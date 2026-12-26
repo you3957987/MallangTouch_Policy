@@ -30,7 +30,7 @@
     <div class="brand">Mellangtopia</div>
     <h1>Privacy Policy</h1>
     <p class="meta"><a href="index.html" lang="ko" hreflang="ko">한국어</a></p>
-    <p class="meta">Effective <time datetime="2026-10-29">October 29, 2026</time> · Last updated <time datetime="2026-12-07">December 7, 2026</time></p>
+    <p class="meta">Effective <time datetime="2026-10-29">October 29, 2026</time> · Last updated <time datetime="2026-12-26">December 26, 2026</time></p>
     <p class="lead">The operator of the Android app <strong>Mellangtopia</strong> explains what information the app processes, why it is used, and how it is kept and deleted.</p>
     <p class="meta">Mellangtopia · Android package <code>com.dottoline.mallangtouch</code></p>
     <div class="summary">Game progress is stored on your device. Connecting to Google Play Games lets you continue your progress across devices using the same Play Games account and Google cloud storage. The app shows no ads and contains no advertising SDK that uses an advertising ID. The app handles support email and screen capture or sharing when you choose to use those features.</div>
@@ -60,7 +60,7 @@
         <tr><th scope="row">Support inquiries</th><td>Email address, display name, message, and attachments you send, plus inquiry category, app version, Android version, and device model.</td><td>The app passes the inquiry to your email app. The operator receives it only after you send the email and uses it to respond, investigate issues, and provide follow-up support.</td></tr>
         <tr><th scope="row">Optional diagnostic attachment</th><td>The current diagnostic feature includes the app and Android versions, language and screen size, current content type, count of placed props, open screen, and download status. An attachment covers the 15 minutes before it is created and includes screen transitions, game actions and interaction outcomes and reasons an action was rejected, mode changes, save, sync and download status, and error types and locations in the code.</td><td>The app keeps a limited recent history on your device to reproduce issues and diagnose bugs or performance problems. If you choose to attach diagnostics, the app passes a JSON file to your email app. The operator receives it only if you send the email.</td></tr>
         <tr><th scope="row">Photo decoration, saving and sharing</th><td>The screen image you ask to capture, crop region, selected decorations, and text you enter.</td><td>The app creates the resulting image on your device for preview, gallery saving, or sharing to an app you choose. It does not automatically upload these images to the operator's server.</td></tr>
-        <tr><th scope="row">Game mail updates</th><td>A network request for the public list of game mail and rewards hosted on GitHub.</td><td>The app downloads the latest list without sending your player ID or saved game data in the request. GitHub may process connection information such as an IP address.</td></tr>
+        <tr><th scope="row">Game mail and app update checks</th><td>Network requests for the public game mail and rewards list and app update requirements hosted on GitHub.</td><td>The app downloads the latest mail list. When Google Play offers an update, the app also downloads the version requirements and checks the installed version on your device to determine whether the update is required. The app does not include your player ID or saved game data in these requests. GitHub may process connection information such as an IP address.</td></tr>
       </tbody>
     </table></div>
     <p class="note">Multi-device merging and separate device settings apply starting with the versions that support these features. Earlier versions synced an entire save, and any game settings included in those saves may still be in the cloud. Update the app on each device that needs to read the new save format.</p>
@@ -76,7 +76,7 @@
       <li><strong>Google Play app updates.</strong> Checks for updates when you open or return to the app. See <a href="https://developer.android.com/guide/playcore/in-app-updates?hl=en#data-safety">Google's guidance on in-app update data</a>.</li>
       <li><strong>Google Play Asset Delivery.</strong> Downloads additional game resources such as Mellang animations and keeps those resources after updates. See <a href="https://developer.android.com/guide/playcore/asset-delivery?hl=en#data-safety">Google's guidance on asset delivery data</a>.</li>
       <li><strong>Email services.</strong> Your email service and the operator's Gmail transmit and keep support messages and optional diagnostic attachments. You send the message yourself after reviewing it in your email app. Do not include unnecessary sensitive information such as passwords, national identification numbers, or card numbers.</li>
-      <li><strong>GitHub.</strong> Hosts the public list of game mail and this policy page. The <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> describes how it processes connection information.</li>
+      <li><strong>GitHub.</strong> Hosts the public game mail list, app update requirements, and this policy page. The <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> describes how it processes connection information.</li>
       <li><strong>Sharing apps you choose.</strong> Sharing sends the selected image to the receiving app. What happens afterward depends on that app's policies and your choices.</li>
     </ul>
     <p>The SDK may use a data synchronization foreground service to download and extract Google Play resources. You can see download progress in the app.</p>
@@ -109,12 +109,12 @@
     <p>To delete progress across all devices, close the app and clear the app data on each device first. Then delete Mellangtopia's data in Google Play Games on the same account. Keep the app closed until you have completed both steps. A copy still on a device may recreate the cloud save the next time the game syncs. Google Play purchase history, Play records, and files you saved outside the app are managed separately.</p>
     <h3>Deletion requests and privacy inquiries</h3>
     <p><strong>The app currently has no dedicated feature to request deletion of game data from the operator. The operator does not run a process to delete device or Google Play Games data on your behalf.</strong> Use the Android and Google Play Games controls above to delete game progress. The app does not automatically delete game data within 90 days.</p>
-    <p>For questions about data processing or your rights under applicable law, email <a href="mailto:dottoline3957987@gmail.com">dottoline3957987@gmail.com</a>. The operator cannot use this general contact channel to remotely delete your Google account or on-device progress. Do not send passwords or full payment card numbers.</p>
+    <p>For questions about data processing or your rights under applicable law, email <a href="mailto:dottolinesupport@gmail.com">dottolinesupport@gmail.com</a>. The operator cannot use this general contact channel to remotely delete your Google account or on-device progress. Do not send passwords or full payment card numbers.</p>
     <p>Use Google's account and game data controls for your Google account and data managed by Google. The operator does not receive your Google password or delete your Google account on your behalf.</p>
   </section>
   <section id="security">
     <h2>6. Security</h2>
-    <p>The app uses Android's app-specific storage. Google Play Games uses HTTPS in transit. The public game mail list and this website are also served over HTTPS. The operator handles inquiry records to the extent needed to provide support.</p>
+    <p>The app uses Android's app-specific storage. Google Play Games uses HTTPS in transit. The public game mail list, app update requirements, and this website are also served over HTTPS. The operator handles inquiry records to the extent needed to provide support.</p>
     <p>The app does not directly request your Google password, full credit card number, contacts list, or precise location. Because the operator cannot fully control device security or external services, keep your device lock and account security settings up to date.</p>
   </section>
   <section id="minors">
@@ -128,7 +128,7 @@
   <section id="contact">
     <h2>9. Privacy inquiries</h2>
     <div class="contact">
-      <p><strong>Mellangtopia operator</strong> · <a href="mailto:dottoline3957987@gmail.com">dottoline3957987@gmail.com</a></p>
+      <p><strong>Mellangtopia operator</strong> · <a href="mailto:dottolinesupport@gmail.com">dottolinesupport@gmail.com</a></p>
       <p>Contact this address with questions about data processing and your rights under applicable law. The operator does not run a dedicated game-data deletion request channel.</p>
     </div>
   </section>
