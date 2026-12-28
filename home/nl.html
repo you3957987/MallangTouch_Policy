@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mellangtopia is een ontspannend Android-spel met 70 soorten Mellangs. Aai ze en maak met je favoriete spullen een gezellig plekje voor jezelf.">
+  <meta name="description" content="Mellangtopia · Speel met 70 soorten Mellangs in een ontspannen pixelartspel voor Android. Richt met je zachte vriendjes een knus plekje in.">
   <meta name="theme-color" content="#fff9ef">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>Mellangtopia | Je eigen plekje met de Mellangs</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Mellangtopia | Richt met je zachte vriendjes een knus plekje in.</title>
   <link rel="canonical" href="https://you3957987.github.io/MallangTouch_Policy/home/nl.html">
   <link rel="alternate" hreflang="ko" href="https://you3957987.github.io/MallangTouch_Policy/home.html">
   <link rel="alternate" hreflang="en" href="https://you3957987.github.io/MallangTouch_Policy/home-en.html">
@@ -32,99 +32,116 @@
   <script defer src="site.js"></script>
 </head>
 <body id="top">
-  <header class="wrap">
-    <a class="brand" href="#top"><img src="basic.png" alt="">Mellangtopia</a>
+<div class="book">
+  <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <header>
+    <a class="brand" href="#top"><img src="basic.png" alt=""><img class="wordmark" src="media/wordmark.webp" width="2164" height="357" alt="Mellangtopia"></a>
     <nav aria-label="Mellangtopia">
-      <a href="#friends">Ontmoet de Mellangs</a>
-      <a href="#play">Spelbeelden</a>
+      <a href="#present">Voorregistratie</a>
+      <a href="#friends">Mellang-gids</a>
+      <a href="#play">Gameplay</a>
+      <a href="#trailer">Trailer</a>
       <a href="#info">Spelinfo</a>
     </nav>
-    <button class="language" type="button" aria-haspopup="dialog" aria-controls="languages" aria-label="Taal kiezen">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-        <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 12h18"/>
-      </svg><span>Nederlands</span>
-    </button>
+    <button class="lang" aria-label="Taal kiezen" aria-controls="languages" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span>Nederlands ▾</span></button>
   </header>
   <main>
-    <div class="hero wrap">
-      <img src="picnic.png" width="1024" height="500" fetchpriority="high" alt="Mellangtopia">
+    <div class="spread">
+      <i class="washi"></i><i class="washi"></i>
+      <div class="land">
+        <canvas id="world" aria-hidden="true"></canvas>
+        <div class="headline"><h1><img class="wordmark" src="media/wordmark.webp" width="2164" height="357" alt="Mellangtopia"></h1><p>Richt met je zachte vriendjes een knus plekje in.</p></div>
+        <div class="scene" role="img" aria-label="Mellang · Kat-Mellang · Wolk-Mellang"></div>
+        <button class="pause" data-play="Animatie afspelen" data-pause="Animatie pauzeren" aria-label="Animatie pauzeren">Ⅱ</button>
+      </div>
     </div>
-    <section class="intro wrap" id="friends">
-      <h1>Je eigen plekje met de Mellangs</h1>
-      <p>Mellangtopia is een ontspannend Android-spel met 70 soorten Mellangs.<br>Aai ze en maak met je favoriete spullen een gezellig plekje voor jezelf.</p>
-      <div class="friends" role="group" aria-label="Vriendschapsbeloningen">
-        <button type="button" data-friend="basic" aria-pressed="false" aria-controls="gifts"><img src="basic.png" alt="">Mellang</button>
-        <button type="button" data-friend="cat" aria-pressed="true" aria-controls="gifts"><img src="cat.png" alt="">Kat-Mellang</button>
-        <button type="button" data-friend="cloud" aria-pressed="false" aria-controls="gifts"><img src="cloud.png" alt="">Wolk-Mellang</button>
-        <button type="button" data-friend="macaron" aria-pressed="false" aria-controls="gifts"><img src="macaron.png" alt="">Macaron-Mellang</button>
-        <button type="button" data-friend="otter" aria-pressed="false" aria-controls="gifts"><img src="otter.png" alt="">Otter-Mellang</button>
-      </div>
-      <div class="gifts" id="gifts" aria-live="polite" aria-atomic="true">
+    <div class="summary">
+      <p>Speel met 70 soorten Mellangs in een ontspannen pixelartspel voor Android.</p>
+      <div class="actions"><button class="big" aria-controls="movie" aria-haspopup="dialog"><span class="playdot" aria-hidden="true">▶</span>Bekijk trailer</button></div>
+    </div>
+    <section class="ticket" id="present">
+      <div class="inside">
+        <div class="gifticons"><img src="cat.png" alt="Kat-Mellang"><img src="cloud.png" alt="Wolk-Mellang"></div>
         <div>
-          <h2><span id="friend">Kat-Mellang</span> · Vriendschapsbeloningen</h2>
-          <p>Kies een Mellang en ontdek welke cadeautjes jullie vriendschap oplevert.</p>
+          <h2>Cadeau voor voorregistratie</h2>
+          <h3>Maak kennis met Kat-Mellang en Wolk-Mellang!</h3>
+          <p>Heb je een van deze Mellangs al? Je krijgt 100 Mellang-scherfjes per dubbel exemplaar.</p>
         </div>
+        <div class="stub"><button disabled>Nu voorregistreren</button></div>
+      </div>
+    </section>
+    <section id="friends" class="center">
+      <div class="tag">Mellang-gids</div>
+      <h2>Met wie speel je vandaag?</h2>
+      <p>Kies een Mellang en tik op een vriendschapscadeau om het te vergroten.</p>
+      <div class="pick" role="group" aria-label="Mellang-gids">
+        <button data-key="basic" data-title="Cadeaus van Mellang" data-prop1="Theeservies" data-prop2="Bank · Roze" data-prop3="Staande lamp · Bloemknop" aria-pressed="false" aria-controls="gifts" aria-label="Mellang"><span><img src="basic.png" alt=""></span>Klassiek</button>
+        <button data-key="cat" data-title="Cadeaus van Kat-Mellang" data-prop1="Hangmat · Kat" data-prop2="Kussen · Vis" data-prop3="Deurmat · Kat" aria-pressed="true" aria-controls="gifts" aria-label="Kat-Mellang"><span><img src="cat.png" alt=""></span>Kat</button>
+        <button data-key="cloud" data-title="Cadeaus van Wolk-Mellang" data-prop1="Lade · Wolk" data-prop2="Luchtbevochtiger · Wolk" data-prop3="Veiligheidsbril · Wolk" aria-pressed="false" aria-controls="gifts" aria-label="Wolk-Mellang"><span><img src="cloud.png" alt=""></span>Wolk</button>
+        <button data-key="pudding" data-title="Cadeaus van Pudding-Mellang" data-prop1="Timer · Pudding" data-prop2="Zeepdispenser · Pudding" data-prop3="Maatcilinders · Pudding" aria-pressed="false" aria-controls="gifts" aria-label="Pudding-Mellang"><span><img src="media/pudding.webp" alt=""></span>Pudding</button>
+        <button data-key="otter" data-title="Cadeaus van Otter-Mellang" data-prop1="Bootje · Otter" data-prop2="Kiezelblad · Otter" data-prop3="Kussen · Schelp" aria-pressed="false" aria-controls="gifts" aria-label="Otter-Mellang"><span><img src="otter.png" alt=""></span>Otter</button>
+      </div>
+      <div class="giftrow" id="gifts" data-zoom="@ vergroten">
+        <h3 id="which" aria-live="polite"></h3>
         <div class="rewards">
-          <figure><img data-gift="prop" src="cat-prop.png" alt=""><figcaption>Voorwerpen</figcaption></figure>
-          <figure><img data-gift="sticker" src="cat-sticker.png" alt=""><figcaption>Stickers</figcaption></figure>
-          <figure><img data-gift="frame" src="cat-frame.png" alt=""><figcaption>Kader</figcaption></figure>
+          <div class="shelf prop" data-kind="prop" data-count="3"><h4>Voorwerpen</h4><div class="items"></div></div>
+          <div class="shelf sticker" data-kind="sticker" data-count="8"><h4>Stickers</h4><div class="items"></div></div>
+          <div class="shelf frame" data-kind="frame" data-count="4"><h4>Kader</h4><div class="items"></div></div>
         </div>
       </div>
     </section>
-    <section id="play">
-      <div class="wrap">
-        <h2>Een dag in Mellangtopia</h2>
-        <div class="album">
-          <article>
-            <a href="garden.jpg" aria-label="Richt je kamer in · Vergroten">
-              <img loading="lazy" src="garden.jpg" width="1080" height="1920" alt="Richt je kamer in">
-            </a>
-            <h3>Richt je kamer in</h3>
-          </article>
-          <article>
-            <a href="cat.jpg" aria-label="Foto van de dag · Vergroten">
-              <img loading="lazy" src="cat.jpg" width="1080" height="1920" alt="Foto van de dag">
-            </a>
-            <h3>Foto van de dag</h3>
-          </article>
-          <article>
-            <a href="stack.jpg" aria-label="Minispellen · Vergroten">
-              <img loading="lazy" src="stack.jpg" width="1080" height="1920" alt="Minispellen">
-            </a>
-            <h3>Minispellen</h3>
-          </article>
-          <article>
-            <a href="arstack.jpg" aria-label="Spelen in AR · Vergroten">
-              <img loading="lazy" src="arstack.jpg" width="1080" height="1920" alt="Spelen in AR">
-            </a>
-            <h3>Spelen in AR</h3>
-          </article>
-        </div>
+    <section id="play" class="feature center">
+      <div class="tag">Gameplay</div>
+      <h2>Ook buiten het spel samen</h2>
+      <div class="modes">
+        <article class="mode">
+          <i class="washi"></i>
+          <div><h3>Een vriendje op je scherm</h3><p>Zet de overlay aan en zie je Mellang over je scherm lopen terwijl je chat of op internet surft.</p><small>Vereist Android 13 of hoger en toestemming voor weergave over andere apps.</small></div>
+          <div class="screen" role="img" aria-label="Een vriendje op je scherm">
+            <div class="clock">12:30</div><img class="face" src="otter.png" alt="">
+            <div class="apps" aria-hidden="true"><b>♪</b><b>✉</b><b>☁</b></div>
+          </div>
+        </article>
+        <article class="mode">
+          <i class="washi"></i>
+          <div><h3>Mellangs in jouw wereld</h3><p>Breng je eigen plekje tot leven met AR.<br>Je kunt ook samen minigames spelen.</p><small>Vereist cameratoegang en een apparaat met ondersteuning voor ARCore en Vulkan.</small></div>
+          <div class="screen"><img loading="lazy" src="media/arstack.webp" alt="AR-minigames"></div>
+        </article>
+      </div>
+      <div class="album">
+        <button aria-label="Richt je plekje in vergroten"><i class="washi"></i><img loading="lazy" src="garden.jpg" alt="Richt je plekje in">Richt je plekje in</button>
+        <button aria-label="Foto versieren vergroten"><i class="washi"></i><img loading="lazy" src="cat.jpg" alt="Foto versieren">Foto versieren</button>
+        <button aria-label="Allerlei minigames vergroten"><i class="washi"></i><img class="badminton" loading="lazy" src="media/badminton.webp" alt="Badminton">Allerlei minigames</button>
+        <button aria-label="AR-minigames vergroten"><i class="washi"></i><img loading="lazy" src="media/arstack.webp" alt="AR-minigames">AR-minigames</button>
       </div>
     </section>
-    <section class="wrap" id="info">
+    <section id="trailer" class="film center">
+      <div class="tag">Trailer</div><h2>Een dag met de Mellangs</h2>
+      <button class="poster" aria-controls="movie" aria-haspopup="dialog" aria-label="Bekijk trailer">
+        <img loading="lazy" src="picnic.png" width="1024" height="500" alt=""><span aria-hidden="true">▶</span>
+      </button>
+    </section>
+    <section id="info" class="center">
       <h2>Spelinfo</h2>
       <dl>
-        <div><dt>Apparaten</dt><dd>Vereist Android 10 of hoger. AR vereist cameratoegang en een apparaat dat ARCore en Vulkan ondersteunt.</dd></div>
-        <div><dt>Overlay</dt><dd>Vanaf Android 13 kun je weergave over andere apps toestaan. Zo blijft je Mellang bij je terwijl je die apps gebruikt.</dd></div>
-        <div><dt>Spel opslaan</dt><dd>Je voortgang wordt op je apparaat opgeslagen. Maak verbinding met Google Play Games om met hetzelfde account op een ander apparaat verder te spelen.</dd></div>
+        <div><dt>Apparaten</dt><dd>Speel vanaf Android 10. Voor de overlay en AR gelden extra vereisten.</dd></div>
+        <div><dt>Google Play Games</dt><dd>Je voortgang wordt op je apparaat opgeslagen. Google Play Games gebruikt je spelers-ID om je account te herkennen en je opgeslagen spel op je apparaten te synchroniseren. <a class="under" href="../privacy-en.html">Privacybeleid (EN)</a></dd></div>
+        <div><dt>Ondersteuning</dt><dd>MellangLine beheert dit spel. Vragen over het spel? <a class="under" href="mailto:dottolinesupport@gmail.com">Neem contact met ons op</a>.</dd></div>
       </dl>
     </section>
   </main>
-  <footer>
-    <div class="wrap">
-      <span>© DotToLine</span>
-      <a href="../privacy-en.html">Privacybeleid (EN)</a>
-      <a href="../terms.html#english">Servicevoorwaarden (EN)</a>
-      <a href="mailto:dottolinesupport@gmail.com">Contact</a>
-    </div>
+  <footer class="foot">
+    <span>© 2026 MellangLine</span>
+    <a href="../privacy-en.html">Privacybeleid (EN)</a>
+    <a href="../terms.html#english">Servicevoorwaarden (EN)</a>
+    <a href="mailto:dottolinesupport@gmail.com">Contact</a>
+    <a href="#top">Naar boven ↑</a>
   </footer>
-  <dialog id="languages" aria-labelledby="language-title">
-    <div class="dialog-head">
-      <h2 id="language-title">Taal kiezen</h2>
-      <button type="button" aria-label="Sluiten">×</button>
-    </div>
-    <div class="choices">
+</div>
+<dialog id="languages" aria-labelledby="language-title">
+  <button class="close" aria-label="Sluiten">×</button>
+  <h3 id="language-title">Taal kiezen</h3>
+  <div class="choices">
       <a href="../home.html" lang="ko" hreflang="ko">한국어</a>
       <a href="../home-en.html" lang="en" hreflang="en">English</a>
       <a href="ja.html" lang="ja" hreflang="ja">日本語</a>
@@ -143,11 +160,15 @@
       <a href="pl.html" lang="pl" hreflang="pl">Polski</a>
       <a href="nl.html" lang="nl" hreflang="nl" aria-current="page">Nederlands</a>
       <a href="ms.html" lang="ms" hreflang="ms">Bahasa Melayu</a>
-    </div>
-  </dialog>
-  <dialog id="viewer" aria-label="Spelbeelden">
-    <button type="button" aria-label="Sluiten">×</button>
-    <img alt="">
-  </dialog>
+  </div>
+</dialog>
+<dialog id="movie" aria-label="Trailer">
+  <button class="close" aria-label="Sluiten">×</button>
+  <video controls playsinline preload="none" poster="picnic.png" data-src="trailer.mp4"></video>
+</dialog>
+<dialog id="photo" aria-label="Mellang-gids · Gameplay">
+  <button class="close" aria-label="Sluiten">×</button>
+  <img alt="">
+</dialog>
 </body>
 </html>

@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mellangtopia è un gioco rilassante per Android con 70 tipi di Mellang. Fai loro una carezza e crea uno spazio tutto tuo con gli oggetti che ami.">
+  <meta name="description" content="Mellangtopia · Gioca con 70 tipi di Mellang in questo rilassante gioco in pixel art per Android. Decora il tuo piccolo rifugio con tanti amici morbidosi.">
   <meta name="theme-color" content="#fff9ef">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>Mellangtopia | Un piccolo rifugio con i tuoi Mellang</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Mellangtopia | Decora il tuo piccolo rifugio con tanti amici morbidosi.</title>
   <link rel="canonical" href="https://you3957987.github.io/MallangTouch_Policy/home/it.html">
   <link rel="alternate" hreflang="ko" href="https://you3957987.github.io/MallangTouch_Policy/home.html">
   <link rel="alternate" hreflang="en" href="https://you3957987.github.io/MallangTouch_Policy/home-en.html">
@@ -32,99 +32,116 @@
   <script defer src="site.js"></script>
 </head>
 <body id="top">
-  <header class="wrap">
-    <a class="brand" href="#top"><img src="basic.png" alt="">Mellangtopia</a>
+<div class="book">
+  <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <header>
+    <a class="brand" href="#top"><img src="basic.png" alt=""><img class="wordmark" src="media/wordmark.webp" width="2164" height="357" alt="Mellangtopia"></a>
     <nav aria-label="Mellangtopia">
-      <a href="#friends">Scopri i Mellang</a>
+      <a href="#present">Preregistrazione</a>
+      <a href="#friends">Guida Mellang</a>
       <a href="#play">Il gioco</a>
+      <a href="#trailer">Trailer</a>
       <a href="#info">Informazioni</a>
     </nav>
-    <button class="language" type="button" aria-haspopup="dialog" aria-controls="languages" aria-label="Scegli la lingua">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-        <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 12h18"/>
-      </svg><span>Italiano</span>
-    </button>
+    <button class="lang" aria-label="Scegli la lingua" aria-controls="languages" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span>Italiano ▾</span></button>
   </header>
   <main>
-    <div class="hero wrap">
-      <img src="picnic.png" width="1024" height="500" fetchpriority="high" alt="Mellangtopia">
+    <div class="spread">
+      <i class="washi"></i><i class="washi"></i>
+      <div class="land">
+        <canvas id="world" aria-hidden="true"></canvas>
+        <div class="headline"><h1><img class="wordmark" src="media/wordmark.webp" width="2164" height="357" alt="Mellangtopia"></h1><p>Decora il tuo piccolo rifugio con tanti amici morbidosi.</p></div>
+        <div class="scene" role="img" aria-label="Mellang · Mellang Gattino · Mellang Nuvola"></div>
+        <button class="pause" data-play="Avvia animazione" data-pause="Pausa animazione" aria-label="Pausa animazione">Ⅱ</button>
+      </div>
     </div>
-    <section class="intro wrap" id="friends">
-      <h1>Un piccolo rifugio con i tuoi Mellang</h1>
-      <p>Mellangtopia è un gioco rilassante per Android con 70 tipi di Mellang.<br>Fai loro una carezza e crea uno spazio tutto tuo con gli oggetti che ami.</p>
-      <div class="friends" role="group" aria-label="Ricompense di affinità">
-        <button type="button" data-friend="basic" aria-pressed="false" aria-controls="gifts"><img src="basic.png" alt="">Mellang</button>
-        <button type="button" data-friend="cat" aria-pressed="true" aria-controls="gifts"><img src="cat.png" alt="">Mellang Gattino</button>
-        <button type="button" data-friend="cloud" aria-pressed="false" aria-controls="gifts"><img src="cloud.png" alt="">Mellang Nuvola</button>
-        <button type="button" data-friend="macaron" aria-pressed="false" aria-controls="gifts"><img src="macaron.png" alt="">Mellang Macaron</button>
-        <button type="button" data-friend="otter" aria-pressed="false" aria-controls="gifts"><img src="otter.png" alt="">Mellang Lontra</button>
-      </div>
-      <div class="gifts" id="gifts" aria-live="polite" aria-atomic="true">
+    <div class="summary">
+      <p>Gioca con 70 tipi di Mellang in questo rilassante gioco in pixel art per Android.</p>
+      <div class="actions"><button class="big" aria-controls="movie" aria-haspopup="dialog"><span class="playdot" aria-hidden="true">▶</span>Guarda il trailer</button></div>
+    </div>
+    <section class="ticket" id="present">
+      <div class="inside">
+        <div class="gifticons"><img src="cat.png" alt="Mellang Gattino"><img src="cloud.png" alt="Mellang Nuvola"></div>
         <div>
-          <h2><span id="friend">Mellang Gattino</span> · Ricompense di affinità</h2>
-          <p>Scegli un Mellang e scopri i regali che riceverai facendo amicizia.</p>
+          <h2>Regalo di preregistrazione</h2>
+          <h3>Incontra Mellang Gattino e Mellang Nuvola!</h3>
+          <p>Riceverai 100 frammenti di Mellang per ciascuno dei due che possiedi già.</p>
         </div>
+        <div class="stub"><button disabled>Preregistrati</button></div>
+      </div>
+    </section>
+    <section id="friends" class="center">
+      <div class="tag">Guida Mellang</div>
+      <h2>Con chi vuoi giocare oggi?</h2>
+      <p>Scegli un Mellang e tocca i regali di amicizia per ingrandirli.</p>
+      <div class="pick" role="group" aria-label="Guida Mellang">
+        <button data-key="basic" data-title="Regali di Mellang" data-prop1="Servizio da tè" data-prop2="Divano · Rosa" data-prop3="Lampada da terra" aria-pressed="false" aria-controls="gifts" aria-label="Mellang"><span><img src="basic.png" alt=""></span>Classico</button>
+        <button data-key="cat" data-title="Regali di Mellang Gattino" data-prop1="Amaca · Gattino" data-prop2="Cuscino · Pesce" data-prop3="Zerbino · Gattino" aria-pressed="true" aria-controls="gifts" aria-label="Mellang Gattino"><span><img src="cat.png" alt=""></span>Gattino</button>
+        <button data-key="cloud" data-title="Regali di Mellang Nuvola" data-prop1="Cassetto · Nuvola" data-prop2="Umidificatore · Nuvola" data-prop3="Occhiali protettivi" aria-pressed="false" aria-controls="gifts" aria-label="Mellang Nuvola"><span><img src="cloud.png" alt=""></span>Nuvola</button>
+        <button data-key="pudding" data-title="Regali di Mellang Budino" data-prop1="Timer · Budino" data-prop2="Dosatore di sapone" data-prop3="Cilindri graduati" aria-pressed="false" aria-controls="gifts" aria-label="Mellang Budino"><span><img src="media/pudding.webp" alt=""></span>Budino</button>
+        <button data-key="otter" data-title="Regali di Mellang Lontra" data-prop1="Barchetta · Lontra" data-prop2="Vassoio di ciottoli" data-prop3="Cuscino · Conchiglia" aria-pressed="false" aria-controls="gifts" aria-label="Mellang Lontra"><span><img src="otter.png" alt=""></span>Lontra</button>
+      </div>
+      <div class="giftrow" id="gifts" data-zoom="Ingrandisci @">
+        <h3 id="which" aria-live="polite"></h3>
         <div class="rewards">
-          <figure><img data-gift="prop" src="cat-prop.png" alt=""><figcaption>Oggetti</figcaption></figure>
-          <figure><img data-gift="sticker" src="cat-sticker.png" alt=""><figcaption>Adesivi</figcaption></figure>
-          <figure><img data-gift="frame" src="cat-frame.png" alt=""><figcaption>Cornice</figcaption></figure>
+          <div class="shelf prop" data-kind="prop" data-count="3"><h4>Oggetti</h4><div class="items"></div></div>
+          <div class="shelf sticker" data-kind="sticker" data-count="8"><h4>Adesivi</h4><div class="items"></div></div>
+          <div class="shelf frame" data-kind="frame" data-count="4"><h4>Cornice</h4><div class="items"></div></div>
         </div>
       </div>
     </section>
-    <section id="play">
-      <div class="wrap">
-        <h2>Una giornata a Mellangtopia</h2>
-        <div class="album">
-          <article>
-            <a href="garden.jpg" aria-label="Arreda la stanza · Ingrandisci">
-              <img loading="lazy" src="garden.jpg" width="1080" height="1920" alt="Arreda la stanza">
-            </a>
-            <h3>Arreda la stanza</h3>
-          </article>
-          <article>
-            <a href="cat.jpg" aria-label="Foto del giorno · Ingrandisci">
-              <img loading="lazy" src="cat.jpg" width="1080" height="1920" alt="Foto del giorno">
-            </a>
-            <h3>Foto del giorno</h3>
-          </article>
-          <article>
-            <a href="stack.jpg" aria-label="Minigiochi · Ingrandisci">
-              <img loading="lazy" src="stack.jpg" width="1080" height="1920" alt="Minigiochi">
-            </a>
-            <h3>Minigiochi</h3>
-          </article>
-          <article>
-            <a href="arstack.jpg" aria-label="Gioca in RA · Ingrandisci">
-              <img loading="lazy" src="arstack.jpg" width="1080" height="1920" alt="Gioca in RA">
-            </a>
-            <h3>Gioca in RA</h3>
-          </article>
-        </div>
+    <section id="play" class="feature center">
+      <div class="tag">Il gioco</div>
+      <h2>Insieme anche fuori dal gioco</h2>
+      <div class="modes">
+        <article class="mode">
+          <i class="washi"></i>
+          <div><h3>Un amico sullo schermo</h3><p>Attiva la sovrapposizione per vedere il tuo Mellang passeggiare sullo schermo mentre scrivi messaggi o navighi in rete.</p><small>Richiede Android 13 o versioni successive e il permesso di apparire sopra altre app.</small></div>
+          <div class="screen" role="img" aria-label="Un amico sullo schermo">
+            <div class="clock">12:30</div><img class="face" src="otter.png" alt="">
+            <div class="apps" aria-hidden="true"><b>♪</b><b>✉</b><b>☁</b></div>
+          </div>
+        </article>
+        <article class="mode">
+          <i class="washi"></i>
+          <div><h3>I Mellang nel tuo mondo</h3><p>Porta il tuo rifugio nel mondo reale con la realtà aumentata.<br>Potete anche divertirvi insieme con i minigiochi.</p><small>Servono l’accesso alla fotocamera e un dispositivo compatibile con ARCore e Vulkan.</small></div>
+          <div class="screen"><img loading="lazy" src="media/arstack.webp" alt="Minigiochi in AR"></div>
+        </article>
+      </div>
+      <div class="album">
+        <button aria-label="Ingrandisci Decora il rifugio"><i class="washi"></i><img loading="lazy" src="garden.jpg" alt="Decora il rifugio">Decora il rifugio</button>
+        <button aria-label="Ingrandisci Decora foto"><i class="washi"></i><img loading="lazy" src="cat.jpg" alt="Decora foto">Decora foto</button>
+        <button aria-label="Ingrandisci Tanti minigiochi"><i class="washi"></i><img class="badminton" loading="lazy" src="media/badminton.webp" alt="Badminton">Tanti minigiochi</button>
+        <button aria-label="Ingrandisci Minigiochi in AR"><i class="washi"></i><img loading="lazy" src="media/arstack.webp" alt="Minigiochi in AR">Minigiochi in AR</button>
       </div>
     </section>
-    <section class="wrap" id="info">
+    <section id="trailer" class="film center">
+      <div class="tag">Trailer</div><h2>Una giornata con i Mellang</h2>
+      <button class="poster" aria-controls="movie" aria-haspopup="dialog" aria-label="Guarda il trailer">
+        <img loading="lazy" src="picnic.png" width="1024" height="500" alt=""><span aria-hidden="true">▶</span>
+      </button>
+    </section>
+    <section id="info" class="center">
       <h2>Informazioni</h2>
       <dl>
-        <div><dt>Dispositivi</dt><dd>Richiede Android 10 o successivo. La RA richiede accesso alla fotocamera e un dispositivo compatibile con ARCore e Vulkan.</dd></div>
-        <div><dt>In primo piano</dt><dd>Da Android 13 puoi consentire la visualizzazione sopra le altre app per tenere il tuo Mellang vicino mentre le usi.</dd></div>
-        <div><dt>Salvataggi</dt><dd>I progressi vengono salvati sul dispositivo. Collegati a Google Play Games per continuare su un altro dispositivo con lo stesso account.</dd></div>
+        <div><dt>Dispositivi</dt><dd>Disponibile da Android 10. La sovrapposizione e la modalità AR hanno requisiti aggiuntivi.</dd></div>
+        <div><dt>Google Play Games</dt><dd>I progressi vengono salvati sul dispositivo. La connessione a Google Play Games usa il tuo ID giocatore per riconoscere il tuo account e sincronizzare i salvataggi tra dispositivi. <a class="under" href="../privacy-en.html">Informativa sulla privacy (EN)</a></dd></div>
+        <div><dt>Assistenza</dt><dd>MellangLine gestisce il gioco. Hai domande? <a class="under" href="mailto:dottolinesupport@gmail.com">Contattaci</a>.</dd></div>
       </dl>
     </section>
   </main>
-  <footer>
-    <div class="wrap">
-      <span>© DotToLine</span>
-      <a href="../privacy-en.html">Informativa sulla privacy (EN)</a>
-      <a href="../terms.html#english">Termini di servizio (EN)</a>
-      <a href="mailto:dottolinesupport@gmail.com">Contattaci</a>
-    </div>
+  <footer class="foot">
+    <span>© 2026 MellangLine</span>
+    <a href="../privacy-en.html">Informativa sulla privacy (EN)</a>
+    <a href="../terms.html#english">Termini di servizio (EN)</a>
+    <a href="mailto:dottolinesupport@gmail.com">Contattaci</a>
+    <a href="#top">Torna su ↑</a>
   </footer>
-  <dialog id="languages" aria-labelledby="language-title">
-    <div class="dialog-head">
-      <h2 id="language-title">Scegli la lingua</h2>
-      <button type="button" aria-label="Chiudi">×</button>
-    </div>
-    <div class="choices">
+</div>
+<dialog id="languages" aria-labelledby="language-title">
+  <button class="close" aria-label="Chiudi">×</button>
+  <h3 id="language-title">Scegli la lingua</h3>
+  <div class="choices">
       <a href="../home.html" lang="ko" hreflang="ko">한국어</a>
       <a href="../home-en.html" lang="en" hreflang="en">English</a>
       <a href="ja.html" lang="ja" hreflang="ja">日本語</a>
@@ -143,11 +160,15 @@
       <a href="pl.html" lang="pl" hreflang="pl">Polski</a>
       <a href="nl.html" lang="nl" hreflang="nl">Nederlands</a>
       <a href="ms.html" lang="ms" hreflang="ms">Bahasa Melayu</a>
-    </div>
-  </dialog>
-  <dialog id="viewer" aria-label="Il gioco">
-    <button type="button" aria-label="Chiudi">×</button>
-    <img alt="">
-  </dialog>
+  </div>
+</dialog>
+<dialog id="movie" aria-label="Trailer">
+  <button class="close" aria-label="Chiudi">×</button>
+  <video controls playsinline preload="none" poster="picnic.png" data-src="trailer.mp4"></video>
+</dialog>
+<dialog id="photo" aria-label="Guida Mellang · Il gioco">
+  <button class="close" aria-label="Chiudi">×</button>
+  <img alt="">
+</dialog>
 </body>
 </html>

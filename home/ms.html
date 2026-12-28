@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mellangtopia ialah permainan santai untuk Android dengan 70 jenis Mellang. Belai mereka dan hiasi sudut rehat anda dengan barangan kegemaran anda.">
+  <meta name="description" content="Mellangtopia · Bermain dengan 70 jenis Mellang dalam permainan seni piksel yang menenangkan untuk Android. Hiasi sudut kecilmu bersama rakan-rakan yang gebu.">
   <meta name="theme-color" content="#fff9ef">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>Mellangtopia | Ruang santai bersama Mellang</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Mellangtopia | Hiasi sudut kecilmu bersama rakan-rakan yang gebu.</title>
   <link rel="canonical" href="https://you3957987.github.io/MallangTouch_Policy/home/ms.html">
   <link rel="alternate" hreflang="ko" href="https://you3957987.github.io/MallangTouch_Policy/home.html">
   <link rel="alternate" hreflang="en" href="https://you3957987.github.io/MallangTouch_Policy/home-en.html">
@@ -32,99 +32,116 @@
   <script defer src="site.js"></script>
 </head>
 <body id="top">
-  <header class="wrap">
-    <a class="brand" href="#top"><img src="basic.png" alt="">Mellangtopia</a>
+<div class="book">
+  <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <header>
+    <a class="brand" href="#top"><img src="basic.png" alt=""><img class="wordmark" src="media/wordmark.webp" width="2164" height="357" alt="Mellangtopia"></a>
     <nav aria-label="Mellangtopia">
-      <a href="#friends">Kenali Mellang</a>
-      <a href="#play">Paparan permainan</a>
+      <a href="#present">Prapendaftaran</a>
+      <a href="#friends">Panduan Mellang</a>
+      <a href="#play">Cara bermain</a>
+      <a href="#trailer">Treler</a>
       <a href="#info">Maklumat</a>
     </nav>
-    <button class="language" type="button" aria-haspopup="dialog" aria-controls="languages" aria-label="Pilih bahasa">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-        <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 12h18"/>
-      </svg><span>Bahasa Melayu</span>
-    </button>
+    <button class="lang" aria-label="Pilih bahasa" aria-controls="languages" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span>Bahasa Melayu ▾</span></button>
   </header>
   <main>
-    <div class="hero wrap">
-      <img src="picnic.png" width="1024" height="500" fetchpriority="high" alt="Mellangtopia">
+    <div class="spread">
+      <i class="washi"></i><i class="washi"></i>
+      <div class="land">
+        <canvas id="world" aria-hidden="true"></canvas>
+        <div class="headline"><h1><img class="wordmark" src="media/wordmark.webp" width="2164" height="357" alt="Mellangtopia"></h1><p>Hiasi sudut kecilmu bersama rakan-rakan yang gebu.</p></div>
+        <div class="scene" role="img" aria-label="Mellang · Mellang Kucing · Mellang Awan"></div>
+        <button class="pause" data-play="Mainkan animasi" data-pause="Jeda animasi" aria-label="Jeda animasi">Ⅱ</button>
+      </div>
     </div>
-    <section class="intro wrap" id="friends">
-      <h1>Ruang santai bersama Mellang</h1>
-      <p>Mellangtopia ialah permainan santai untuk Android dengan 70 jenis Mellang.<br>Belai mereka dan hiasi sudut rehat anda dengan barangan kegemaran anda.</p>
-      <div class="friends" role="group" aria-label="Ganjaran keakraban">
-        <button type="button" data-friend="basic" aria-pressed="false" aria-controls="gifts"><img src="basic.png" alt="">Mellang</button>
-        <button type="button" data-friend="cat" aria-pressed="true" aria-controls="gifts"><img src="cat.png" alt="">Mellang Kucing</button>
-        <button type="button" data-friend="cloud" aria-pressed="false" aria-controls="gifts"><img src="cloud.png" alt="">Mellang Awan</button>
-        <button type="button" data-friend="macaron" aria-pressed="false" aria-controls="gifts"><img src="macaron.png" alt="">Mellang Makaron</button>
-        <button type="button" data-friend="otter" aria-pressed="false" aria-controls="gifts"><img src="otter.png" alt="">Mellang Memerang</button>
-      </div>
-      <div class="gifts" id="gifts" aria-live="polite" aria-atomic="true">
+    <div class="summary">
+      <p>Bermain dengan 70 jenis Mellang dalam permainan seni piksel yang menenangkan untuk Android.</p>
+      <div class="actions"><button class="big" aria-controls="movie" aria-haspopup="dialog"><span class="playdot" aria-hidden="true">▶</span>Tonton treler</button></div>
+    </div>
+    <section class="ticket" id="present">
+      <div class="inside">
+        <div class="gifticons"><img src="cat.png" alt="Mellang Kucing"><img src="cloud.png" alt="Mellang Awan"></div>
         <div>
-          <h2><span id="friend">Mellang Kucing</span> · Ganjaran keakraban</h2>
-          <p>Pilih Mellang untuk melihat hadiah yang boleh diterima apabila semakin mesra.</p>
+          <h2>Hadiah khas prapendaftaran</h2>
+          <h3>Kenali Mellang Kucing dan Mellang Awan!</h3>
+          <p>Anda akan menerima 100 Serpihan Mellang bagi setiap jenis hadiah Mellang yang sudah dimiliki.</p>
         </div>
+        <div class="stub"><button disabled>Pradaftar sekarang</button></div>
+      </div>
+    </section>
+    <section id="friends" class="center">
+      <div class="tag">Panduan Mellang</div>
+      <h2>Nak bermain dengan siapa hari ini?</h2>
+      <p>Pilih Mellang dan ketik hadiah persahabatan untuk membesarkannya.</p>
+      <div class="pick" role="group" aria-label="Panduan Mellang">
+        <button data-key="basic" data-title="Hadiah daripada Mellang" data-prop1="Set teh" data-prop2="Sofa · Merah jambu" data-prop3="Lampu lantai" aria-pressed="false" aria-controls="gifts" aria-label="Mellang"><span><img src="basic.png" alt=""></span>Klasik</button>
+        <button data-key="cat" data-title="Hadiah daripada Mellang Kucing" data-prop1="Buaian kain · Kucing" data-prop2="Kusyen · Ikan" data-prop3="Keset kaki · Kucing" aria-pressed="true" aria-controls="gifts" aria-label="Mellang Kucing"><span><img src="cat.png" alt=""></span>Kucing</button>
+        <button data-key="cloud" data-title="Hadiah daripada Mellang Awan" data-prop1="Laci · Awan" data-prop2="Pelembap udara · Awan" data-prop3="Gogal · Awan" aria-pressed="false" aria-controls="gifts" aria-label="Mellang Awan"><span><img src="cloud.png" alt=""></span>Awan</button>
+        <button data-key="pudding" data-title="Hadiah daripada Mellang Puding" data-prop1="Pemasa · Puding" data-prop2="Pendispens sabun · Puding" data-prop3="Silinder penyukat" aria-pressed="false" aria-controls="gifts" aria-label="Mellang Puding"><span><img src="media/pudding.webp" alt=""></span>Puding</button>
+        <button data-key="otter" data-title="Hadiah daripada Mellang Memerang" data-prop1="Perahu · Memerang" data-prop2="Dulang kerikil · Memerang" data-prop3="Kusyen · Cangkerang" aria-pressed="false" aria-controls="gifts" aria-label="Mellang Memerang"><span><img src="otter.png" alt=""></span>Memerang</button>
+      </div>
+      <div class="giftrow" id="gifts" data-zoom="Besarkan @">
+        <h3 id="which" aria-live="polite"></h3>
         <div class="rewards">
-          <figure><img data-gift="prop" src="cat-prop.png" alt=""><figcaption>Hiasan</figcaption></figure>
-          <figure><img data-gift="sticker" src="cat-sticker.png" alt=""><figcaption>Pelekat</figcaption></figure>
-          <figure><img data-gift="frame" src="cat-frame.png" alt=""><figcaption>Bingkai</figcaption></figure>
+          <div class="shelf prop" data-kind="prop" data-count="3"><h4>Hiasan</h4><div class="items"></div></div>
+          <div class="shelf sticker" data-kind="sticker" data-count="8"><h4>Pelekat</h4><div class="items"></div></div>
+          <div class="shelf frame" data-kind="frame" data-count="4"><h4>Bingkai</h4><div class="items"></div></div>
         </div>
       </div>
     </section>
-    <section id="play">
-      <div class="wrap">
-        <h2>Sehari di Mellangtopia</h2>
-        <div class="album">
-          <article>
-            <a href="garden.jpg" aria-label="Hias bilik anda · Besarkan">
-              <img loading="lazy" src="garden.jpg" width="1080" height="1920" alt="Hias bilik anda">
-            </a>
-            <h3>Hias bilik anda</h3>
-          </article>
-          <article>
-            <a href="cat.jpg" aria-label="Foto hari ini · Besarkan">
-              <img loading="lazy" src="cat.jpg" width="1080" height="1920" alt="Foto hari ini">
-            </a>
-            <h3>Foto hari ini</h3>
-          </article>
-          <article>
-            <a href="stack.jpg" aria-label="Permainan mini · Besarkan">
-              <img loading="lazy" src="stack.jpg" width="1080" height="1920" alt="Permainan mini">
-            </a>
-            <h3>Permainan mini</h3>
-          </article>
-          <article>
-            <a href="arstack.jpg" aria-label="Bermain dalam AR · Besarkan">
-              <img loading="lazy" src="arstack.jpg" width="1080" height="1920" alt="Bermain dalam AR">
-            </a>
-            <h3>Bermain dalam AR</h3>
-          </article>
-        </div>
+    <section id="play" class="feature center">
+      <div class="tag">Cara bermain</div>
+      <h2>Bersama di luar permainan</h2>
+      <div class="modes">
+        <article class="mode">
+          <i class="washi"></i>
+          <div><h3>Rakan kecil pada skrin</h3><p>Hidupkan mod tindanan untuk melihat Mellang berjalan pada skrin semasa anda menghantar mesej atau melayari internet.</p><small>Memerlukan Android 13 ke atas dan kebenaran untuk dipaparkan di atas aplikasi lain.</small></div>
+          <div class="screen" role="img" aria-label="Rakan kecil pada skrin">
+            <div class="clock">12:30</div><img class="face" src="otter.png" alt="">
+            <div class="apps" aria-hidden="true"><b>♪</b><b>✉</b><b>☁</b></div>
+          </div>
+        </article>
+        <article class="mode">
+          <i class="washi"></i>
+          <div><h3>Mellang di dunia nyata</h3><p>Gunakan mod AR untuk melihat ruang yang anda hias di dunia nyata.<br>Anda juga boleh bermain permainan mini bersama Mellang.</p><small>Memerlukan akses kamera dan peranti yang menyokong ARCore dan Vulkan.</small></div>
+          <div class="screen"><img loading="lazy" src="media/arstack.webp" alt="Permainan mini AR"></div>
+        </article>
+      </div>
+      <div class="album">
+        <button aria-label="Besarkan Hiasi sudut anda"><i class="washi"></i><img loading="lazy" src="garden.jpg" alt="Hiasi sudut anda">Hiasi sudut anda</button>
+        <button aria-label="Besarkan Hias foto"><i class="washi"></i><img loading="lazy" src="cat.jpg" alt="Hias foto">Hias foto</button>
+        <button aria-label="Besarkan Pelbagai permainan mini"><i class="washi"></i><img class="badminton" loading="lazy" src="media/badminton.webp" alt="Badminton">Pelbagai permainan mini</button>
+        <button aria-label="Besarkan Permainan mini AR"><i class="washi"></i><img loading="lazy" src="media/arstack.webp" alt="Permainan mini AR">Permainan mini AR</button>
       </div>
     </section>
-    <section class="wrap" id="info">
+    <section id="trailer" class="film center">
+      <div class="tag">Treler</div><h2>Sehari bersama Mellang</h2>
+      <button class="poster" aria-controls="movie" aria-haspopup="dialog" aria-label="Tonton treler">
+        <img loading="lazy" src="picnic.png" width="1024" height="500" alt=""><span aria-hidden="true">▶</span>
+      </button>
+    </section>
+    <section id="info" class="center">
       <h2>Maklumat</h2>
       <dl>
-        <div><dt>Peranti</dt><dd>Memerlukan Android 10 atau lebih baharu. AR memerlukan akses kamera dan peranti yang menyokong ARCore dan Vulkan.</dd></div>
-        <div><dt>Paparan tindih</dt><dd>Pada Android 13 atau lebih baharu, benarkan paparan di atas aplikasi lain supaya Mellang dapat menemani anda semasa menggunakan aplikasi tersebut.</dd></div>
-        <div><dt>Simpan kemajuan</dt><dd>Kemajuan disimpan pada peranti. Sambungkan ke Google Play Games untuk menyambung permainan pada peranti lain dengan akaun yang sama.</dd></div>
+        <div><dt>Peranti</dt><dd>Main pada Android 10 atau lebih baharu. Mod tindanan dan AR mempunyai keperluan peranti tambahan.</dd></div>
+        <div><dt>Google Play Games</dt><dd>Kemajuan disimpan pada peranti anda. Sambungan ke Google Play Games menggunakan ID pemain untuk mengenal pasti akaun dan menyegerakkan simpanan antara peranti. <a class="under" href="../privacy-en.html">Dasar privasi (EN)</a></dd></div>
+        <div><dt>Sokongan</dt><dd>Permainan ini dikendalikan oleh MellangLine. Ada soalan? <a class="under" href="mailto:dottolinesupport@gmail.com">Hubungi kami</a>.</dd></div>
       </dl>
     </section>
   </main>
-  <footer>
-    <div class="wrap">
-      <span>© DotToLine</span>
-      <a href="../privacy-en.html">Dasar privasi (EN)</a>
-      <a href="../terms.html#english">Syarat Perkhidmatan (EN)</a>
-      <a href="mailto:dottolinesupport@gmail.com">Hubungi</a>
-    </div>
+  <footer class="foot">
+    <span>© 2026 MellangLine</span>
+    <a href="../privacy-en.html">Dasar privasi (EN)</a>
+    <a href="../terms.html#english">Syarat Perkhidmatan (EN)</a>
+    <a href="mailto:dottolinesupport@gmail.com">Hubungi</a>
+    <a href="#top">Kembali ke atas ↑</a>
   </footer>
-  <dialog id="languages" aria-labelledby="language-title">
-    <div class="dialog-head">
-      <h2 id="language-title">Pilih bahasa</h2>
-      <button type="button" aria-label="Tutup">×</button>
-    </div>
-    <div class="choices">
+</div>
+<dialog id="languages" aria-labelledby="language-title">
+  <button class="close" aria-label="Tutup">×</button>
+  <h3 id="language-title">Pilih bahasa</h3>
+  <div class="choices">
       <a href="../home.html" lang="ko" hreflang="ko">한국어</a>
       <a href="../home-en.html" lang="en" hreflang="en">English</a>
       <a href="ja.html" lang="ja" hreflang="ja">日本語</a>
@@ -143,11 +160,15 @@
       <a href="pl.html" lang="pl" hreflang="pl">Polski</a>
       <a href="nl.html" lang="nl" hreflang="nl">Nederlands</a>
       <a href="ms.html" lang="ms" hreflang="ms" aria-current="page">Bahasa Melayu</a>
-    </div>
-  </dialog>
-  <dialog id="viewer" aria-label="Paparan permainan">
-    <button type="button" aria-label="Tutup">×</button>
-    <img alt="">
-  </dialog>
+  </div>
+</dialog>
+<dialog id="movie" aria-label="Treler">
+  <button class="close" aria-label="Tutup">×</button>
+  <video controls playsinline preload="none" poster="picnic.png" data-src="trailer.mp4"></video>
+</dialog>
+<dialog id="photo" aria-label="Panduan Mellang · Cara bermain">
+  <button class="close" aria-label="Tutup">×</button>
+  <img alt="">
+</dialog>
 </body>
 </html>

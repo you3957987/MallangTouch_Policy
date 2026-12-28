@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mellangtopia 是一款有 70 種梅朗陪你玩的 Android 療癒遊戲。 摸摸梅朗，擺上喜歡的小物，打造專屬於你的休憩角落。">
+  <meta name="description" content="Mellangtopia · 在這款 Android 像素風療癒遊戲中和 70 種梅朗一起玩吧。 和軟綿綿的朋友一起布置專屬於你的小天地。">
   <meta name="theme-color" content="#fff9ef">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>Mellangtopia | 和梅朗一起打造溫馨小窩</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Mellangtopia | 和軟綿綿的朋友一起布置專屬於你的小天地。</title>
   <link rel="canonical" href="https://you3957987.github.io/MallangTouch_Policy/home/zh-TW.html">
   <link rel="alternate" hreflang="ko" href="https://you3957987.github.io/MallangTouch_Policy/home.html">
   <link rel="alternate" hreflang="en" href="https://you3957987.github.io/MallangTouch_Policy/home-en.html">
@@ -32,99 +32,116 @@
   <script defer src="site.js"></script>
 </head>
 <body id="top">
-  <header class="wrap">
-    <a class="brand" href="#top"><img src="basic.png" alt="">Mellangtopia</a>
+<div class="book">
+  <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <header>
+    <a class="brand" href="#top"><img src="basic.png" alt=""><img class="wordmark" src="media/wordmark.webp" width="2164" height="357" alt="Mellangtopia"></a>
     <nav aria-label="Mellangtopia">
-      <a href="#friends">認識梅朗</a>
-      <a href="#play">遊戲畫面</a>
+      <a href="#present">事前登錄</a>
+      <a href="#friends">梅朗圖鑑</a>
+      <a href="#play">遊戲介紹</a>
+      <a href="#trailer">預告片</a>
       <a href="#info">遊戲資訊</a>
     </nav>
-    <button class="language" type="button" aria-haspopup="dialog" aria-controls="languages" aria-label="選擇語言">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-        <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 12h18"/>
-      </svg><span>繁體中文</span>
-    </button>
+    <button class="lang" aria-label="選擇語言" aria-controls="languages" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span>繁體中文 ▾</span></button>
   </header>
   <main>
-    <div class="hero wrap">
-      <img src="picnic.png" width="1024" height="500" fetchpriority="high" alt="Mellangtopia">
+    <div class="spread">
+      <i class="washi"></i><i class="washi"></i>
+      <div class="land">
+        <canvas id="world" aria-hidden="true"></canvas>
+        <div class="headline"><h1><img class="wordmark" src="media/wordmark.webp" width="2164" height="357" alt="Mellangtopia"></h1><p>和軟綿綿的朋友一起布置專屬於你的小天地。</p></div>
+        <div class="scene" role="img" aria-label="梅朗 · 貓咪梅朗 · 雲朵梅朗"></div>
+        <button class="pause" data-play="播放動畫" data-pause="暫停動畫" aria-label="暫停動畫">Ⅱ</button>
+      </div>
     </div>
-    <section class="intro wrap" id="friends">
-      <h1>和梅朗一起打造溫馨小窩</h1>
-      <p>Mellangtopia 是一款有 70 種梅朗陪你玩的 Android 療癒遊戲。<br>摸摸梅朗，擺上喜歡的小物，打造專屬於你的休憩角落。</p>
-      <div class="friends" role="group" aria-label="好感度獎勵">
-        <button type="button" data-friend="basic" aria-pressed="false" aria-controls="gifts"><img src="basic.png" alt="">梅朗</button>
-        <button type="button" data-friend="cat" aria-pressed="true" aria-controls="gifts"><img src="cat.png" alt="">貓咪梅朗</button>
-        <button type="button" data-friend="cloud" aria-pressed="false" aria-controls="gifts"><img src="cloud.png" alt="">雲朵梅朗</button>
-        <button type="button" data-friend="macaron" aria-pressed="false" aria-controls="gifts"><img src="macaron.png" alt="">馬卡龍梅朗</button>
-        <button type="button" data-friend="otter" aria-pressed="false" aria-controls="gifts"><img src="otter.png" alt="">水獺梅朗</button>
-      </div>
-      <div class="gifts" id="gifts" aria-live="polite" aria-atomic="true">
+    <div class="summary">
+      <p>在這款 Android 像素風療癒遊戲中和 70 種梅朗一起玩吧。</p>
+      <div class="actions"><button class="big" aria-controls="movie" aria-haspopup="dialog"><span class="playdot" aria-hidden="true">▶</span>觀看預告片</button></div>
+    </div>
+    <section class="ticket" id="present">
+      <div class="inside">
+        <div class="gifticons"><img src="cat.png" alt="貓咪梅朗"><img src="cloud.png" alt="雲朵梅朗"></div>
         <div>
-          <h2><span id="friend">貓咪梅朗</span> · 好感度獎勵</h2>
-          <p>選一隻梅朗，看看感情變好後能獲得哪些禮物。</p>
+          <h2>事前登錄特別好禮</h2>
+          <h3>來認識貓咪梅朗和雲朵梅朗吧！</h3>
+          <p>已擁有的梅朗每種可獲得 100 個梅朗碎片。</p>
         </div>
+        <div class="stub"><button disabled>立即事前登錄</button></div>
+      </div>
+    </section>
+    <section id="friends" class="center">
+      <div class="tag">梅朗圖鑑</div>
+      <h2>今天想和誰玩呢？</h2>
+      <p>選擇梅朗並點選好感度禮物即可放大查看。</p>
+      <div class="pick" role="group" aria-label="梅朗圖鑑">
+        <button data-key="basic" data-title="梅朗的禮物" data-prop1="茶具組" data-prop2="粉紅沙發" data-prop3="花苞立燈" aria-pressed="false" aria-controls="gifts" aria-label="梅朗"><span><img src="basic.png" alt=""></span>基本</button>
+        <button data-key="cat" data-title="貓咪梅朗的禮物" data-prop1="貓咪吊床" data-prop2="魚抱枕" data-prop3="貓咪地墊" aria-pressed="true" aria-controls="gifts" aria-label="貓咪梅朗"><span><img src="cat.png" alt=""></span>貓咪</button>
+        <button data-key="cloud" data-title="雲朵梅朗的禮物" data-prop1="雲朵抽屜" data-prop2="雲朵加濕器" data-prop3="雲朵護目鏡" aria-pressed="false" aria-controls="gifts" aria-label="雲朵梅朗"><span><img src="cloud.png" alt=""></span>雲朵</button>
+        <button data-key="pudding" data-title="布丁梅朗的禮物" data-prop1="布丁計時器" data-prop2="布丁按壓皂瓶" data-prop3="布丁量筒" aria-pressed="false" aria-controls="gifts" aria-label="布丁梅朗"><span><img src="media/pudding.webp" alt=""></span>布丁</button>
+        <button data-key="otter" data-title="水獺梅朗的禮物" data-prop1="水獺小船" data-prop2="水獺卵石盤" data-prop3="貝殼抱枕" aria-pressed="false" aria-controls="gifts" aria-label="水獺梅朗"><span><img src="otter.png" alt=""></span>水獺</button>
+      </div>
+      <div class="giftrow" id="gifts" data-zoom="放大查看@">
+        <h3 id="which" aria-live="polite"></h3>
         <div class="rewards">
-          <figure><img data-gift="prop" src="cat-prop.png" alt=""><figcaption>道具</figcaption></figure>
-          <figure><img data-gift="sticker" src="cat-sticker.png" alt=""><figcaption>貼紙</figcaption></figure>
-          <figure><img data-gift="frame" src="cat-frame.png" alt=""><figcaption>相框</figcaption></figure>
+          <div class="shelf prop" data-kind="prop" data-count="3"><h4>道具</h4><div class="items"></div></div>
+          <div class="shelf sticker" data-kind="sticker" data-count="8"><h4>貼紙</h4><div class="items"></div></div>
+          <div class="shelf frame" data-kind="frame" data-count="4"><h4>相框</h4><div class="items"></div></div>
         </div>
       </div>
     </section>
-    <section id="play">
-      <div class="wrap">
-        <h2>與梅朗共度的一天</h2>
-        <div class="album">
-          <article>
-            <a href="garden.jpg" aria-label="布置房間 · 放大">
-              <img loading="lazy" src="garden.jpg" width="1080" height="1920" alt="布置房間">
-            </a>
-            <h3>布置房間</h3>
-          </article>
-          <article>
-            <a href="cat.jpg" aria-label="今日相片 · 放大">
-              <img loading="lazy" src="cat.jpg" width="1080" height="1920" alt="今日相片">
-            </a>
-            <h3>今日相片</h3>
-          </article>
-          <article>
-            <a href="stack.jpg" aria-label="小遊戲 · 放大">
-              <img loading="lazy" src="stack.jpg" width="1080" height="1920" alt="小遊戲">
-            </a>
-            <h3>小遊戲</h3>
-          </article>
-          <article>
-            <a href="arstack.jpg" aria-label="來玩 AR · 放大">
-              <img loading="lazy" src="arstack.jpg" width="1080" height="1920" alt="來玩 AR">
-            </a>
-            <h3>來玩 AR</h3>
-          </article>
-        </div>
+    <section id="play" class="feature center">
+      <div class="tag">遊戲介紹</div>
+      <h2>遊戲外也能在一起</h2>
+      <div class="modes">
+        <article class="mode">
+          <i class="washi"></i>
+          <div><h3>螢幕上的小夥伴</h3><p>開啟懸浮模式後即使在傳訊息或瀏覽網頁時也能看到梅朗在螢幕上走動。</p><small>需要 Android 13 以上版本及顯示在其他應用程式上層的權限。</small></div>
+          <div class="screen" role="img" aria-label="螢幕上的小夥伴">
+            <div class="clock">12:30</div><img class="face" src="otter.png" alt="">
+            <div class="apps" aria-hidden="true"><b>♪</b><b>✉</b><b>☁</b></div>
+          </div>
+        </article>
+        <article class="mode">
+          <i class="washi"></i>
+          <div><h3>梅朗來到現實世界</h3><p>透過 AR 模式讓布置好的空間出現在眼前。<br>還能和梅朗一起玩小遊戲。</p><small>裝置須支援 ARCore 和 Vulkan 並允許使用相機。</small></div>
+          <div class="screen"><img loading="lazy" src="media/arstack.webp" alt="AR 小遊戲"></div>
+        </article>
+      </div>
+      <div class="album">
+        <button aria-label="放大查看布置你的小天地"><i class="washi"></i><img loading="lazy" src="garden.jpg" alt="布置你的小天地">布置你的小天地</button>
+        <button aria-label="放大查看裝飾照片"><i class="washi"></i><img loading="lazy" src="cat.jpg" alt="裝飾照片">裝飾照片</button>
+        <button aria-label="放大查看各式小遊戲"><i class="washi"></i><img class="badminton" loading="lazy" src="media/badminton.webp" alt="羽球">各式小遊戲</button>
+        <button aria-label="放大查看AR 小遊戲"><i class="washi"></i><img loading="lazy" src="media/arstack.webp" alt="AR 小遊戲">AR 小遊戲</button>
       </div>
     </section>
-    <section class="wrap" id="info">
+    <section id="trailer" class="film center">
+      <div class="tag">預告片</div><h2>和梅朗度過的一天</h2>
+      <button class="poster" aria-controls="movie" aria-haspopup="dialog" aria-label="觀看預告片">
+        <img loading="lazy" src="picnic.png" width="1024" height="500" alt=""><span aria-hidden="true">▶</span>
+      </button>
+    </section>
+    <section id="info" class="center">
       <h2>遊戲資訊</h2>
       <dl>
-        <div><dt>支援裝置</dt><dd>需使用 Android 10 以上版本。AR 模式需要相機權限，且裝置須支援 ARCore 和 Vulkan。</dd></div>
-        <div><dt>懸浮顯示</dt><dd>在 Android 13 以上版本允許顯示在其他應用程式上層，使用其他程式時也有梅朗陪伴。</dd></div>
-        <div><dt>遊戲存檔</dt><dd>進度會儲存在裝置上。連結 Google Play Games 後，即可用同一個帳戶在其他裝置上接著玩。</dd></div>
+        <div><dt>支援裝置</dt><dd>支援 Android 10 以上版本。懸浮模式與 AR 模式另有裝置需求。</dd></div>
+        <div><dt>Google Play Games</dt><dd>遊戲進度會儲存在裝置上。連結 Google Play Games 後會透過玩家 ID 確認帳戶並同步存檔。你可以在其他裝置上繼續遊玩。 <a class="under" href="../privacy-en.html">隱私權政策 (EN)</a></dd></div>
+        <div><dt>營運與客服</dt><dd>本遊戲由 MellangLine 營運。如有遊戲相關問題請<a class="under" href="mailto:dottolinesupport@gmail.com">聯絡我們</a>。</dd></div>
       </dl>
     </section>
   </main>
-  <footer>
-    <div class="wrap">
-      <span>© DotToLine</span>
-      <a href="../privacy-en.html">隱私權政策 (EN)</a>
-      <a href="../terms.html#english">服務條款 (EN)</a>
-      <a href="mailto:dottolinesupport@gmail.com">聯絡我們</a>
-    </div>
+  <footer class="foot">
+    <span>© 2026 MellangLine</span>
+    <a href="../privacy-en.html">隱私權政策 (EN)</a>
+    <a href="../terms.html#english">服務條款 (EN)</a>
+    <a href="mailto:dottolinesupport@gmail.com">聯絡我們</a>
+    <a href="#top">回到頂端 ↑</a>
   </footer>
-  <dialog id="languages" aria-labelledby="language-title">
-    <div class="dialog-head">
-      <h2 id="language-title">選擇語言</h2>
-      <button type="button" aria-label="關閉">×</button>
-    </div>
-    <div class="choices">
+</div>
+<dialog id="languages" aria-labelledby="language-title">
+  <button class="close" aria-label="關閉">×</button>
+  <h3 id="language-title">選擇語言</h3>
+  <div class="choices">
       <a href="../home.html" lang="ko" hreflang="ko">한국어</a>
       <a href="../home-en.html" lang="en" hreflang="en">English</a>
       <a href="ja.html" lang="ja" hreflang="ja">日本語</a>
@@ -143,11 +160,15 @@
       <a href="pl.html" lang="pl" hreflang="pl">Polski</a>
       <a href="nl.html" lang="nl" hreflang="nl">Nederlands</a>
       <a href="ms.html" lang="ms" hreflang="ms">Bahasa Melayu</a>
-    </div>
-  </dialog>
-  <dialog id="viewer" aria-label="遊戲畫面">
-    <button type="button" aria-label="關閉">×</button>
-    <img alt="">
-  </dialog>
+  </div>
+</dialog>
+<dialog id="movie" aria-label="預告片">
+  <button class="close" aria-label="關閉">×</button>
+  <video controls playsinline preload="none" poster="picnic.png" data-src="trailer.mp4"></video>
+</dialog>
+<dialog id="photo" aria-label="梅朗圖鑑 · 遊戲介紹">
+  <button class="close" aria-label="關閉">×</button>
+  <img alt="">
+</dialog>
 </body>
 </html>

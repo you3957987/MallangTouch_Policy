@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mellangtopia là trò chơi thư giãn trên Android với 70 loại Mellang. Vuốt ve các bạn nhỏ và tự tay tạo góc nghỉ ngơi với những món đồ bạn yêu thích.">
+  <meta name="description" content="Mellangtopia · Chơi cùng 70 loại Mellang trong tựa game đồ họa pixel thư giãn trên Android. Trang trí góc nhỏ của bạn cùng những người bạn mềm mại.">
   <meta name="theme-color" content="#fff9ef">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>Mellangtopia | Góc nhỏ bình yên cùng Mellang</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Mellangtopia | Trang trí góc nhỏ của bạn cùng những người bạn mềm mại.</title>
   <link rel="canonical" href="https://you3957987.github.io/MallangTouch_Policy/home/vi.html">
   <link rel="alternate" hreflang="ko" href="https://you3957987.github.io/MallangTouch_Policy/home.html">
   <link rel="alternate" hreflang="en" href="https://you3957987.github.io/MallangTouch_Policy/home-en.html">
@@ -32,99 +32,116 @@
   <script defer src="site.js"></script>
 </head>
 <body id="top">
-  <header class="wrap">
-    <a class="brand" href="#top"><img src="basic.png" alt="">Mellangtopia</a>
+<div class="book">
+  <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <header>
+    <a class="brand" href="#top"><img src="basic.png" alt=""><img class="wordmark" src="media/wordmark.webp" width="2164" height="357" alt="Mellangtopia"></a>
     <nav aria-label="Mellangtopia">
-      <a href="#friends">Làm quen</a>
-      <a href="#play">Hình ảnh</a>
+      <a href="#present">Đăng ký trước</a>
+      <a href="#friends">Sổ tay Mellang</a>
+      <a href="#play">Cách chơi</a>
+      <a href="#trailer">Trailer</a>
       <a href="#info">Thông tin</a>
     </nav>
-    <button class="language" type="button" aria-haspopup="dialog" aria-controls="languages" aria-label="Chọn ngôn ngữ">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-        <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 12h18"/>
-      </svg><span>Tiếng Việt</span>
-    </button>
+    <button class="lang" aria-label="Chọn ngôn ngữ" aria-controls="languages" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span>Tiếng Việt ▾</span></button>
   </header>
   <main>
-    <div class="hero wrap">
-      <img src="picnic.png" width="1024" height="500" fetchpriority="high" alt="Mellangtopia">
+    <div class="spread">
+      <i class="washi"></i><i class="washi"></i>
+      <div class="land">
+        <canvas id="world" aria-hidden="true"></canvas>
+        <div class="headline"><h1><img class="wordmark" src="media/wordmark.webp" width="2164" height="357" alt="Mellangtopia"></h1><p>Trang trí góc nhỏ của bạn cùng những người bạn mềm mại.</p></div>
+        <div class="scene" role="img" aria-label="Mellang · Mellang Mèo · Mellang Mây"></div>
+        <button class="pause" data-play="Phát hoạt ảnh" data-pause="Tạm dừng hoạt ảnh" aria-label="Tạm dừng hoạt ảnh">Ⅱ</button>
+      </div>
     </div>
-    <section class="intro wrap" id="friends">
-      <h1>Góc nhỏ bình yên cùng Mellang</h1>
-      <p>Mellangtopia là trò chơi thư giãn trên Android với 70 loại Mellang.<br>Vuốt ve các bạn nhỏ và tự tay tạo góc nghỉ ngơi với những món đồ bạn yêu thích.</p>
-      <div class="friends" role="group" aria-label="Thưởng thân thiết">
-        <button type="button" data-friend="basic" aria-pressed="false" aria-controls="gifts"><img src="basic.png" alt="">Mellang</button>
-        <button type="button" data-friend="cat" aria-pressed="true" aria-controls="gifts"><img src="cat.png" alt="">Mellang Mèo</button>
-        <button type="button" data-friend="cloud" aria-pressed="false" aria-controls="gifts"><img src="cloud.png" alt="">Mellang Mây</button>
-        <button type="button" data-friend="macaron" aria-pressed="false" aria-controls="gifts"><img src="macaron.png" alt="">Mellang Macaron</button>
-        <button type="button" data-friend="otter" aria-pressed="false" aria-controls="gifts"><img src="otter.png" alt="">Mellang Rái cá</button>
-      </div>
-      <div class="gifts" id="gifts" aria-live="polite" aria-atomic="true">
+    <div class="summary">
+      <p>Chơi cùng 70 loại Mellang trong tựa game đồ họa pixel thư giãn trên Android.</p>
+      <div class="actions"><button class="big" aria-controls="movie" aria-haspopup="dialog"><span class="playdot" aria-hidden="true">▶</span>Xem trailer</button></div>
+    </div>
+    <section class="ticket" id="present">
+      <div class="inside">
+        <div class="gifticons"><img src="cat.png" alt="Mellang Mèo"><img src="cloud.png" alt="Mellang Mây"></div>
         <div>
-          <h2><span id="friend">Mellang Mèo</span> · Thưởng thân thiết</h2>
-          <p>Chọn một Mellang để xem trước quà tặng khi hai bạn thân thiết hơn.</p>
+          <h2>Quà đăng ký trước</h2>
+          <h3>Làm quen với Mellang Mèo và Mellang Mây nhé!</h3>
+          <p>Bạn sẽ nhận 100 Mảnh Mellang cho mỗi loại đã có trong hai Mellang được tặng.</p>
         </div>
+        <div class="stub"><button disabled>Đăng ký trước</button></div>
+      </div>
+    </section>
+    <section id="friends" class="center">
+      <div class="tag">Sổ tay Mellang</div>
+      <h2>Hôm nay bạn muốn chơi với ai?</h2>
+      <p>Chọn một Mellang rồi chạm vào quà tình bạn để xem ảnh lớn.</p>
+      <div class="pick" role="group" aria-label="Sổ tay Mellang">
+        <button data-key="basic" data-title="Quà từ Mellang" data-prop1="Bộ ấm trà" data-prop2="Ghế sofa · Hồng" data-prop3="Đèn cây · Nụ hoa" aria-pressed="false" aria-controls="gifts" aria-label="Mellang"><span><img src="basic.png" alt=""></span>Cơ bản</button>
+        <button data-key="cat" data-title="Quà từ Mellang Mèo" data-prop1="Võng · Mèo" data-prop2="Gối tựa · Cá" data-prop3="Thảm chân · Mèo" aria-pressed="true" aria-controls="gifts" aria-label="Mellang Mèo"><span><img src="cat.png" alt=""></span>Mèo</button>
+        <button data-key="cloud" data-title="Quà từ Mellang Mây" data-prop1="Ngăn kéo · Mây" data-prop2="Máy tạo ẩm · Mây" data-prop3="Kính bảo hộ · Mây" aria-pressed="false" aria-controls="gifts" aria-label="Mellang Mây"><span><img src="cloud.png" alt=""></span>Mây</button>
+        <button data-key="pudding" data-title="Quà từ Mellang Bánh pudding" data-prop1="Đồng hồ hẹn giờ" data-prop2="Bình bơm xà phòng" data-prop3="Ống đong · Bánh pudding" aria-pressed="false" aria-controls="gifts" aria-label="Mellang Bánh pudding"><span><img src="media/pudding.webp" alt=""></span>Pudding</button>
+        <button data-key="otter" data-title="Quà từ Mellang Rái cá" data-prop1="Thuyền nhỏ · Rái cá" data-prop2="Khay sỏi · Rái cá" data-prop3="Gối tựa · Vỏ sò" aria-pressed="false" aria-controls="gifts" aria-label="Mellang Rái cá"><span><img src="otter.png" alt=""></span>Rái cá</button>
+      </div>
+      <div class="giftrow" id="gifts" data-zoom="Phóng to @">
+        <h3 id="which" aria-live="polite"></h3>
         <div class="rewards">
-          <figure><img data-gift="prop" src="cat-prop.png" alt=""><figcaption>Đồ trang trí</figcaption></figure>
-          <figure><img data-gift="sticker" src="cat-sticker.png" alt=""><figcaption>Nhãn dán</figcaption></figure>
-          <figure><img data-gift="frame" src="cat-frame.png" alt=""><figcaption>Khung</figcaption></figure>
+          <div class="shelf prop" data-kind="prop" data-count="3"><h4>Đồ trang trí</h4><div class="items"></div></div>
+          <div class="shelf sticker" data-kind="sticker" data-count="8"><h4>Nhãn dán</h4><div class="items"></div></div>
+          <div class="shelf frame" data-kind="frame" data-count="4"><h4>Khung</h4><div class="items"></div></div>
         </div>
       </div>
     </section>
-    <section id="play">
-      <div class="wrap">
-        <h2>Một ngày ở Mellangtopia</h2>
-        <div class="album">
-          <article>
-            <a href="garden.jpg" aria-label="Trang trí phòng · Phóng to">
-              <img loading="lazy" src="garden.jpg" width="1080" height="1920" alt="Trang trí phòng">
-            </a>
-            <h3>Trang trí phòng</h3>
-          </article>
-          <article>
-            <a href="cat.jpg" aria-label="Ảnh hôm nay · Phóng to">
-              <img loading="lazy" src="cat.jpg" width="1080" height="1920" alt="Ảnh hôm nay">
-            </a>
-            <h3>Ảnh hôm nay</h3>
-          </article>
-          <article>
-            <a href="stack.jpg" aria-label="Trò chơi nhỏ · Phóng to">
-              <img loading="lazy" src="stack.jpg" width="1080" height="1920" alt="Trò chơi nhỏ">
-            </a>
-            <h3>Trò chơi nhỏ</h3>
-          </article>
-          <article>
-            <a href="arstack.jpg" aria-label="Chơi trong AR · Phóng to">
-              <img loading="lazy" src="arstack.jpg" width="1080" height="1920" alt="Chơi trong AR">
-            </a>
-            <h3>Chơi trong AR</h3>
-          </article>
-        </div>
+    <section id="play" class="feature center">
+      <div class="tag">Cách chơi</div>
+      <h2>Bên nhau cả ngoài trò chơi</h2>
+      <div class="modes">
+        <article class="mode">
+          <i class="washi"></i>
+          <div><h3>Bạn nhỏ trên màn hình</h3><p>Bật chế độ lớp phủ để Mellang dạo chơi trên màn hình khi bạn nhắn tin hoặc lướt web.</p><small>Cần Android 13 trở lên và quyền hiển thị trên ứng dụng khác.</small></div>
+          <div class="screen" role="img" aria-label="Bạn nhỏ trên màn hình">
+            <div class="clock">12:30</div><img class="face" src="otter.png" alt="">
+            <div class="apps" aria-hidden="true"><b>♪</b><b>✉</b><b>☁</b></div>
+          </div>
+        </article>
+        <article class="mode">
+          <i class="washi"></i>
+          <div><h3>Mellang trong thế giới thật</h3><p>Dùng chế độ AR để đưa không gian bạn đã trang trí ra trước mắt.<br>Bạn còn có thể chơi trò chơi nhỏ cùng Mellang.</p><small>Cần quyền truy cập máy ảnh và thiết bị hỗ trợ ARCore cùng Vulkan.</small></div>
+          <div class="screen"><img loading="lazy" src="media/arstack.webp" alt="Trò chơi nhỏ AR"></div>
+        </article>
+      </div>
+      <div class="album">
+        <button aria-label="Phóng to Trang trí góc nhỏ"><i class="washi"></i><img loading="lazy" src="garden.jpg" alt="Trang trí góc nhỏ">Trang trí góc nhỏ</button>
+        <button aria-label="Phóng to Trang trí ảnh"><i class="washi"></i><img loading="lazy" src="cat.jpg" alt="Trang trí ảnh">Trang trí ảnh</button>
+        <button aria-label="Phóng to Nhiều trò chơi nhỏ"><i class="washi"></i><img class="badminton" loading="lazy" src="media/badminton.webp" alt="Cầu lông">Nhiều trò chơi nhỏ</button>
+        <button aria-label="Phóng to Trò chơi nhỏ AR"><i class="washi"></i><img loading="lazy" src="media/arstack.webp" alt="Trò chơi nhỏ AR">Trò chơi nhỏ AR</button>
       </div>
     </section>
-    <section class="wrap" id="info">
+    <section id="trailer" class="film center">
+      <div class="tag">Trailer</div><h2>Một ngày cùng Mellang</h2>
+      <button class="poster" aria-controls="movie" aria-haspopup="dialog" aria-label="Xem trailer">
+        <img loading="lazy" src="picnic.png" width="1024" height="500" alt=""><span aria-hidden="true">▶</span>
+      </button>
+    </section>
+    <section id="info" class="center">
       <h2>Thông tin</h2>
       <dl>
-        <div><dt>Thiết bị</dt><dd>Cần Android 10 trở lên. Chế độ AR cần quyền dùng camera và thiết bị hỗ trợ ARCore cùng Vulkan.</dd></div>
-        <div><dt>Lớp phủ</dt><dd>Trên Android 13 trở lên, hãy cho phép hiển thị trên ứng dụng khác để Mellang ở bên bạn khi dùng các ứng dụng đó.</dd></div>
-        <div><dt>Lưu trò chơi</dt><dd>Tiến trình được lưu trên thiết bị. Kết nối với Google Play Games để chơi tiếp trên thiết bị khác bằng cùng tài khoản.</dd></div>
+        <div><dt>Thiết bị</dt><dd>Chơi trên Android 10 trở lên. Chế độ lớp phủ và AR có yêu cầu riêng về thiết bị.</dd></div>
+        <div><dt>Google Play Games</dt><dd>Tiến trình được lưu trên thiết bị. Khi kết nối với Google Play Games hệ thống dùng mã người chơi để nhận diện tài khoản và đồng bộ dữ liệu giữa các thiết bị. <a class="under" href="../privacy-en.html">Chính sách quyền riêng tư (EN)</a></dd></div>
+        <div><dt>Hỗ trợ</dt><dd>MellangLine vận hành trò chơi. Bạn có câu hỏi? <a class="under" href="mailto:dottolinesupport@gmail.com">Liên hệ với chúng tôi</a>.</dd></div>
       </dl>
     </section>
   </main>
-  <footer>
-    <div class="wrap">
-      <span>© DotToLine</span>
-      <a href="../privacy-en.html">Chính sách quyền riêng tư (EN)</a>
-      <a href="../terms.html#english">Điều khoản dịch vụ (EN)</a>
-      <a href="mailto:dottolinesupport@gmail.com">Liên hệ</a>
-    </div>
+  <footer class="foot">
+    <span>© 2026 MellangLine</span>
+    <a href="../privacy-en.html">Chính sách quyền riêng tư (EN)</a>
+    <a href="../terms.html#english">Điều khoản dịch vụ (EN)</a>
+    <a href="mailto:dottolinesupport@gmail.com">Liên hệ</a>
+    <a href="#top">Về đầu trang ↑</a>
   </footer>
-  <dialog id="languages" aria-labelledby="language-title">
-    <div class="dialog-head">
-      <h2 id="language-title">Chọn ngôn ngữ</h2>
-      <button type="button" aria-label="Đóng">×</button>
-    </div>
-    <div class="choices">
+</div>
+<dialog id="languages" aria-labelledby="language-title">
+  <button class="close" aria-label="Đóng">×</button>
+  <h3 id="language-title">Chọn ngôn ngữ</h3>
+  <div class="choices">
       <a href="../home.html" lang="ko" hreflang="ko">한국어</a>
       <a href="../home-en.html" lang="en" hreflang="en">English</a>
       <a href="ja.html" lang="ja" hreflang="ja">日本語</a>
@@ -143,11 +160,15 @@
       <a href="pl.html" lang="pl" hreflang="pl">Polski</a>
       <a href="nl.html" lang="nl" hreflang="nl">Nederlands</a>
       <a href="ms.html" lang="ms" hreflang="ms">Bahasa Melayu</a>
-    </div>
-  </dialog>
-  <dialog id="viewer" aria-label="Hình ảnh">
-    <button type="button" aria-label="Đóng">×</button>
-    <img alt="">
-  </dialog>
+  </div>
+</dialog>
+<dialog id="movie" aria-label="Trailer">
+  <button class="close" aria-label="Đóng">×</button>
+  <video controls playsinline preload="none" poster="picnic.png" data-src="trailer.mp4"></video>
+</dialog>
+<dialog id="photo" aria-label="Sổ tay Mellang · Cách chơi">
+  <button class="close" aria-label="Đóng">×</button>
+  <img alt="">
+</dialog>
 </body>
 </html>

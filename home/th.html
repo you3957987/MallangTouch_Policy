@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mellangtopia เป็นเกมสบาย ๆ บน Android ที่มีเมลลังให้พบถึง 70 ชนิด ลูบหัวเมลลังแล้วจัดมุมโปรดของคุณด้วยของตกแต่งที่ชอบ">
+  <meta name="description" content="Mellangtopia · เล่นกับเมลลัง 70 ชนิดในเกมพิกเซลอาร์ตแสนผ่อนคลายบน Android ตกแต่งมุมพักผ่อนเล็ก ๆ ของคุณกับผองเพื่อนนุ่มนิ่ม">
   <meta name="theme-color" content="#fff9ef">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>Mellangtopia | มุมพักผ่อนเล็ก ๆ กับเมลลัง</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Mellangtopia | ตกแต่งมุมพักผ่อนเล็ก ๆ ของคุณกับผองเพื่อนนุ่มนิ่ม</title>
   <link rel="canonical" href="https://you3957987.github.io/MallangTouch_Policy/home/th.html">
   <link rel="alternate" hreflang="ko" href="https://you3957987.github.io/MallangTouch_Policy/home.html">
   <link rel="alternate" hreflang="en" href="https://you3957987.github.io/MallangTouch_Policy/home-en.html">
@@ -32,99 +32,116 @@
   <script defer src="site.js"></script>
 </head>
 <body id="top">
-  <header class="wrap">
-    <a class="brand" href="#top"><img src="basic.png" alt="">Mellangtopia</a>
+<div class="book">
+  <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <header>
+    <a class="brand" href="#top"><img src="basic.png" alt=""><img class="wordmark" src="media/wordmark.webp" width="2164" height="357" alt="Mellangtopia"></a>
     <nav aria-label="Mellangtopia">
-      <a href="#friends">รู้จักเมลลัง</a>
-      <a href="#play">ภาพเกม</a>
+      <a href="#present">ลงทะเบียนล่วงหน้า</a>
+      <a href="#friends">คู่มือเมลลัง</a>
+      <a href="#play">วิธีเล่น</a>
+      <a href="#trailer">ตัวอย่างเกม</a>
       <a href="#info">ข้อมูลเกม</a>
     </nav>
-    <button class="language" type="button" aria-haspopup="dialog" aria-controls="languages" aria-label="เลือกภาษา">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-        <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 12h18"/>
-      </svg><span>ไทย</span>
-    </button>
+    <button class="lang" aria-label="เลือกภาษา" aria-controls="languages" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><span>ไทย ▾</span></button>
   </header>
   <main>
-    <div class="hero wrap">
-      <img src="picnic.png" width="1024" height="500" fetchpriority="high" alt="Mellangtopia">
+    <div class="spread">
+      <i class="washi"></i><i class="washi"></i>
+      <div class="land">
+        <canvas id="world" aria-hidden="true"></canvas>
+        <div class="headline"><h1><img class="wordmark" src="media/wordmark.webp" width="2164" height="357" alt="Mellangtopia"></h1><p>ตกแต่งมุมพักผ่อนเล็ก ๆ ของคุณกับผองเพื่อนนุ่มนิ่ม</p></div>
+        <div class="scene" role="img" aria-label="เมลลัง · เมลลังแมว · เมลลังเมฆ"></div>
+        <button class="pause" data-play="เล่นภาพเคลื่อนไหว" data-pause="หยุดภาพเคลื่อนไหวชั่วคราว" aria-label="หยุดภาพเคลื่อนไหวชั่วคราว">Ⅱ</button>
+      </div>
     </div>
-    <section class="intro wrap" id="friends">
-      <h1>มุมพักผ่อนเล็ก ๆ กับเมลลัง</h1>
-      <p>Mellangtopia เป็นเกมสบาย ๆ บน Android ที่มีเมลลังให้พบถึง 70 ชนิด<br>ลูบหัวเมลลังแล้วจัดมุมโปรดของคุณด้วยของตกแต่งที่ชอบ</p>
-      <div class="friends" role="group" aria-label="รางวัลความสนิท">
-        <button type="button" data-friend="basic" aria-pressed="false" aria-controls="gifts"><img src="basic.png" alt="">เมลลัง</button>
-        <button type="button" data-friend="cat" aria-pressed="true" aria-controls="gifts"><img src="cat.png" alt="">เมลลังแมว</button>
-        <button type="button" data-friend="cloud" aria-pressed="false" aria-controls="gifts"><img src="cloud.png" alt="">เมลลังเมฆ</button>
-        <button type="button" data-friend="macaron" aria-pressed="false" aria-controls="gifts"><img src="macaron.png" alt="">เมลลังมาการอง</button>
-        <button type="button" data-friend="otter" aria-pressed="false" aria-controls="gifts"><img src="otter.png" alt="">เมลลังนาก</button>
-      </div>
-      <div class="gifts" id="gifts" aria-live="polite" aria-atomic="true">
+    <div class="summary">
+      <p>เล่นกับเมลลัง 70 ชนิดในเกมพิกเซลอาร์ตแสนผ่อนคลายบน Android</p>
+      <div class="actions"><button class="big" aria-controls="movie" aria-haspopup="dialog"><span class="playdot" aria-hidden="true">▶</span>ดูตัวอย่างเกม</button></div>
+    </div>
+    <section class="ticket" id="present">
+      <div class="inside">
+        <div class="gifticons"><img src="cat.png" alt="เมลลังแมว"><img src="cloud.png" alt="เมลลังเมฆ"></div>
         <div>
-          <h2><span id="friend">เมลลังแมว</span> · รางวัลความสนิท</h2>
-          <p>เลือกเมลลังเพื่อดูตัวอย่างของขวัญที่จะได้รับเมื่อสนิทกันมากขึ้น</p>
+          <h2>ของขวัญพิเศษสำหรับการลงทะเบียนล่วงหน้า</h2>
+          <h3>มาพบกับเมลลังแมวและเมลลังเมฆกันเถอะ!</h3>
+          <p>หากมีเมลลังที่เป็นของขวัญอยู่แล้วจะได้รับเศษเมลลัง 100 ชิ้นต่อชนิดที่ซ้ำ</p>
         </div>
+        <div class="stub"><button disabled>ลงทะเบียนล่วงหน้า</button></div>
+      </div>
+    </section>
+    <section id="friends" class="center">
+      <div class="tag">คู่มือเมลลัง</div>
+      <h2>วันนี้จะเล่นกับใครดีนะ</h2>
+      <p>เลือกเมลลังแล้วแตะของขวัญมิตรภาพเพื่อดูภาพใหญ่</p>
+      <div class="pick" role="group" aria-label="คู่มือเมลลัง">
+        <button data-key="basic" data-title="ของขวัญจากเมลลัง" data-prop1="ชุดน้ำชา" data-prop2="โซฟา · สีชมพู" data-prop3="โคมไฟตั้งพื้น · ดอกตูม" aria-pressed="false" aria-controls="gifts" aria-label="เมลลัง"><span><img src="basic.png" alt=""></span>พื้นฐาน</button>
+        <button data-key="cat" data-title="ของขวัญจากเมลลังแมว" data-prop1="เปลญวน · แมว" data-prop2="หมอนอิง · ปลา" data-prop3="พรมเช็ดเท้า · แมว" aria-pressed="true" aria-controls="gifts" aria-label="เมลลังแมว"><span><img src="cat.png" alt=""></span>แมว</button>
+        <button data-key="cloud" data-title="ของขวัญจากเมลลังเมฆ" data-prop1="ลิ้นชัก · เมฆ" data-prop2="เครื่องเพิ่มความชื้น" data-prop3="แว่นกันลม · เมฆ" aria-pressed="false" aria-controls="gifts" aria-label="เมลลังเมฆ"><span><img src="cloud.png" alt=""></span>เมฆ</button>
+        <button data-key="pudding" data-title="ของขวัญจากเมลลังพุดดิง" data-prop1="ตัวจับเวลา · พุดดิง" data-prop2="ขวดกดสบู่ · พุดดิง" data-prop3="กระบอกตวง · พุดดิง" aria-pressed="false" aria-controls="gifts" aria-label="เมลลังพุดดิง"><span><img src="media/pudding.webp" alt=""></span>พุดดิ้ง</button>
+        <button data-key="otter" data-title="ของขวัญจากเมลลังนาก" data-prop1="เรือเล็ก · นาก" data-prop2="ถาดกรวด · นาก" data-prop3="หมอนอิง · เปลือกหอย" aria-pressed="false" aria-controls="gifts" aria-label="เมลลังนาก"><span><img src="otter.png" alt=""></span>นาก</button>
+      </div>
+      <div class="giftrow" id="gifts" data-zoom="ขยาย@">
+        <h3 id="which" aria-live="polite"></h3>
         <div class="rewards">
-          <figure><img data-gift="prop" src="cat-prop.png" alt=""><figcaption>ของตกแต่ง</figcaption></figure>
-          <figure><img data-gift="sticker" src="cat-sticker.png" alt=""><figcaption>สติกเกอร์</figcaption></figure>
-          <figure><img data-gift="frame" src="cat-frame.png" alt=""><figcaption>กรอบ</figcaption></figure>
+          <div class="shelf prop" data-kind="prop" data-count="3"><h4>ของตกแต่ง</h4><div class="items"></div></div>
+          <div class="shelf sticker" data-kind="sticker" data-count="8"><h4>สติกเกอร์</h4><div class="items"></div></div>
+          <div class="shelf frame" data-kind="frame" data-count="4"><h4>กรอบ</h4><div class="items"></div></div>
         </div>
       </div>
     </section>
-    <section id="play">
-      <div class="wrap">
-        <h2>หนึ่งวันใน Mellangtopia</h2>
-        <div class="album">
-          <article>
-            <a href="garden.jpg" aria-label="แต่งห้องของคุณ · ขยาย">
-              <img loading="lazy" src="garden.jpg" width="1080" height="1920" alt="แต่งห้องของคุณ">
-            </a>
-            <h3>แต่งห้องของคุณ</h3>
-          </article>
-          <article>
-            <a href="cat.jpg" aria-label="ภาพประจำวัน · ขยาย">
-              <img loading="lazy" src="cat.jpg" width="1080" height="1920" alt="ภาพประจำวัน">
-            </a>
-            <h3>ภาพประจำวัน</h3>
-          </article>
-          <article>
-            <a href="stack.jpg" aria-label="มินิเกม · ขยาย">
-              <img loading="lazy" src="stack.jpg" width="1080" height="1920" alt="มินิเกม">
-            </a>
-            <h3>มินิเกม</h3>
-          </article>
-          <article>
-            <a href="arstack.jpg" aria-label="เล่นในโหมด AR · ขยาย">
-              <img loading="lazy" src="arstack.jpg" width="1080" height="1920" alt="เล่นในโหมด AR">
-            </a>
-            <h3>เล่นในโหมด AR</h3>
-          </article>
-        </div>
+    <section id="play" class="feature center">
+      <div class="tag">วิธีเล่น</div>
+      <h2>อยู่ด้วยกันแม้อยู่นอกเกม</h2>
+      <div class="modes">
+        <article class="mode">
+          <i class="washi"></i>
+          <div><h3>เพื่อนตัวน้อยบนหน้าจอ</h3><p>เปิดโหมดโอเวอร์เลย์เพื่อให้เมลลังเดินเล่นบนหน้าจอระหว่างที่คุณส่งข้อความหรือท่องเว็บ</p><small>ต้องใช้ Android 13 ขึ้นไปและอนุญาตให้แสดงทับแอปอื่น</small></div>
+          <div class="screen" role="img" aria-label="เพื่อนตัวน้อยบนหน้าจอ">
+            <div class="clock">12:30</div><img class="face" src="otter.png" alt="">
+            <div class="apps" aria-hidden="true"><b>♪</b><b>✉</b><b>☁</b></div>
+          </div>
+        </article>
+        <article class="mode">
+          <i class="washi"></i>
+          <div><h3>เมลลังในโลกจริง</h3><p>เปิดโหมด AR เพื่อให้มุมที่ตกแต่งไว้ปรากฏตรงหน้า<br>คุณยังเล่นมินิเกมกับเมลลังได้ด้วย</p><small>ต้องอนุญาตให้ใช้กล้องและใช้อุปกรณ์ที่รองรับ ARCore และ Vulkan</small></div>
+          <div class="screen"><img loading="lazy" src="media/arstack.webp" alt="มินิเกม AR"></div>
+        </article>
+      </div>
+      <div class="album">
+        <button aria-label="ขยายตกแต่งมุมโปรด"><i class="washi"></i><img loading="lazy" src="garden.jpg" alt="ตกแต่งมุมโปรด">ตกแต่งมุมโปรด</button>
+        <button aria-label="ขยายแต่งรูป"><i class="washi"></i><img loading="lazy" src="cat.jpg" alt="แต่งรูป">แต่งรูป</button>
+        <button aria-label="ขยายมินิเกมหลากหลาย"><i class="washi"></i><img class="badminton" loading="lazy" src="media/badminton.webp" alt="แบดมินตัน">มินิเกมหลากหลาย</button>
+        <button aria-label="ขยายมินิเกม AR"><i class="washi"></i><img loading="lazy" src="media/arstack.webp" alt="มินิเกม AR">มินิเกม AR</button>
       </div>
     </section>
-    <section class="wrap" id="info">
+    <section id="trailer" class="film center">
+      <div class="tag">ตัวอย่างเกม</div><h2>หนึ่งวันกับเมลลัง</h2>
+      <button class="poster" aria-controls="movie" aria-haspopup="dialog" aria-label="ดูตัวอย่างเกม">
+        <img loading="lazy" src="picnic.png" width="1024" height="500" alt=""><span aria-hidden="true">▶</span>
+      </button>
+    </section>
+    <section id="info" class="center">
       <h2>ข้อมูลเกม</h2>
       <dl>
-        <div><dt>อุปกรณ์</dt><dd>ต้องใช้ Android 10 ขึ้นไป โหมด AR ต้องได้รับสิทธิ์ใช้กล้องและอุปกรณ์ต้องรองรับ ARCore และ Vulkan</dd></div>
-        <div><dt>การแสดงทับ</dt><dd>บน Android 13 ขึ้นไป อนุญาตให้เกมแสดงทับแอปอื่นเพื่อให้เมลลังอยู่เป็นเพื่อนระหว่างที่คุณใช้แอปเหล่านั้น</dd></div>
-        <div><dt>บันทึกเกม</dt><dd>ความคืบหน้าจะบันทึกไว้ในอุปกรณ์ เชื่อมต่อกับ Google Play Games เพื่อเล่นต่อบนอุปกรณ์อื่นด้วยบัญชีเดียวกัน</dd></div>
+        <div><dt>อุปกรณ์</dt><dd>เล่นได้บน Android 10 ขึ้นไป โหมดโอเวอร์เลย์และ AR มีข้อกำหนดเพิ่มเติม</dd></div>
+        <div><dt>Google Play Games</dt><dd>ความคืบหน้าจะถูกบันทึกในอุปกรณ์ เมื่อเชื่อมต่อกับ Google Play Games ระบบจะใช้รหัสผู้เล่นเพื่อระบุบัญชีและซิงค์ข้อมูลที่บันทึกไว้ระหว่างอุปกรณ์ <a class="under" href="../privacy-en.html">นโยบายความเป็นส่วนตัว (EN)</a></dd></div>
+        <div><dt>ฝ่ายช่วยเหลือ</dt><dd>เกมนี้ให้บริการโดย MellangLine หากมีคำถามเกี่ยวกับเกมโปรด<a class="under" href="mailto:dottolinesupport@gmail.com">ติดต่อเรา</a></dd></div>
       </dl>
     </section>
   </main>
-  <footer>
-    <div class="wrap">
-      <span>© DotToLine</span>
-      <a href="../privacy-en.html">นโยบายความเป็นส่วนตัว (EN)</a>
-      <a href="../terms.html#english">ข้อกำหนดในการให้บริการ (EN)</a>
-      <a href="mailto:dottolinesupport@gmail.com">ติดต่อเรา</a>
-    </div>
+  <footer class="foot">
+    <span>© 2026 MellangLine</span>
+    <a href="../privacy-en.html">นโยบายความเป็นส่วนตัว (EN)</a>
+    <a href="../terms.html#english">ข้อกำหนดในการให้บริการ (EN)</a>
+    <a href="mailto:dottolinesupport@gmail.com">ติดต่อเรา</a>
+    <a href="#top">กลับด้านบน ↑</a>
   </footer>
-  <dialog id="languages" aria-labelledby="language-title">
-    <div class="dialog-head">
-      <h2 id="language-title">เลือกภาษา</h2>
-      <button type="button" aria-label="ปิด">×</button>
-    </div>
-    <div class="choices">
+</div>
+<dialog id="languages" aria-labelledby="language-title">
+  <button class="close" aria-label="ปิด">×</button>
+  <h3 id="language-title">เลือกภาษา</h3>
+  <div class="choices">
       <a href="../home.html" lang="ko" hreflang="ko">한국어</a>
       <a href="../home-en.html" lang="en" hreflang="en">English</a>
       <a href="ja.html" lang="ja" hreflang="ja">日本語</a>
@@ -143,11 +160,15 @@
       <a href="pl.html" lang="pl" hreflang="pl">Polski</a>
       <a href="nl.html" lang="nl" hreflang="nl">Nederlands</a>
       <a href="ms.html" lang="ms" hreflang="ms">Bahasa Melayu</a>
-    </div>
-  </dialog>
-  <dialog id="viewer" aria-label="ภาพเกม">
-    <button type="button" aria-label="ปิด">×</button>
-    <img alt="">
-  </dialog>
+  </div>
+</dialog>
+<dialog id="movie" aria-label="ตัวอย่างเกม">
+  <button class="close" aria-label="ปิด">×</button>
+  <video controls playsinline preload="none" poster="picnic.png" data-src="trailer.mp4"></video>
+</dialog>
+<dialog id="photo" aria-label="คู่มือเมลลัง · วิธีเล่น">
+  <button class="close" aria-label="ปิด">×</button>
+  <img alt="">
+</dialog>
 </body>
 </html>
